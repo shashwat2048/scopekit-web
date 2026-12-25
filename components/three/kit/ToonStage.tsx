@@ -24,8 +24,12 @@ let webgl: boolean | undefined;
 function hasWebGL() {
   if (webgl === undefined) {
     try {
-      const gl = document.createElement("canvas").getContext("webgl2");
-      webgl = !!gl;
+      // Without a graphics chip the scenes would be drawn on the processor and stall the page. Stills are better.
+      const gl = document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: true });
+      // Some browsers hand out a processor-drawn context without saying so. Its name gives it away.
+      const info = gl?.getExtension("WEBGL_debug_renderer_info");
+      const renderer = gl && info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)) : "";
+      webgl = !!gl && !/swiftshader|llvmpipe|softpipe|basic render/i.test(renderer);
       gl?.getExtension("WEBGL_lose_context")?.loseContext();
     } catch {
       webgl = false;

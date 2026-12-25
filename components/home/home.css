@@ -170,7 +170,7 @@
 
   .hunt-stage {
     position: relative;
-    height: clamp(30rem, 72svh, 46rem);
+    height: clamp(28rem, 66svh, 46rem); /* leaves room for the tray under it */
     overflow: clip;
     touch-action: pan-y;
   }
@@ -695,8 +695,8 @@
   }
 
   @media (max-width: 47.99rem) {
-    .requests .bubble {
-      width: 17rem;
+    .requests li {
+      padding-bottom: 0.75rem;
     }
   }
 

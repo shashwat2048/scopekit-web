@@ -38,10 +38,23 @@ function useSectionInView(path: string) {
   return path === "/" ? inView : undefined;
 }
 
+/** Whether the page has moved under the menu, so that the menu needs a band to sit on. */
+function useScrolled() {
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const read = () => setScrolled(scrollY > 16);
+    read();
+    addEventListener("scroll", read, { passive: true });
+    return () => removeEventListener("scroll", read);
+  }, []);
+  return scrolled;
+}
+
 export function Nav() {
   const path = usePathname();
   const menu = useRef<HTMLDialogElement>(null);
   const inView = useSectionInView(path);
+  const scrolled = useScrolled();
   // One link at a time: inside a marked section, that section wins over Home.
   const current = (href: string) => {
     if (inView) return href === inView ? "location" : undefined;
@@ -50,11 +63,15 @@ export function Nav() {
   const close = () => menu.current?.close();
   // A link to the page you are on does nothing by itself, so Home and the logo scroll up instead.
   const toTop = (href: string) => {
-    if (href === "/" && path === "/") window.scrollTo({ top: 0 });
+    if (href !== "/" || path !== "/") return;
+    // At once, and again shortly after: a scroll that is still gliding would carry the page off again.
+    const jump = () => scrollY > 0 && window.scrollTo({ top: 0, behavior: "instant" });
+    jump();
+    for (const wait of [80, 200, 400]) setTimeout(jump, wait);
   };
 
   return (
-    <header className="nav">
+    <header className="nav" data-scrolled={scrolled || undefined}>
       <Container stage className="nav-row">
         <Wordmark onClick={() => toTop("/")} />
         <nav aria-label="Main" className="nav-pill on-cream max-lg:hidden">

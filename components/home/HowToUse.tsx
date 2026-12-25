@@ -10,6 +10,12 @@ export function HowToUse() {
       <Container>
         <h2 className="max-w-none">{HOW_TO_USE.title}</h2>
         <p className="mt-5 text-lead">{HOW_TO_USE.intro}</p>
+        <p className="mt-3">
+          Rather not install anything?{" "}
+          <a href="#the-rule" className="link py-1">
+            Copy just the four checks
+          </a>
+        </p>
 
         <div className="grid-page mt-(--space-head)">
           {/* First in the document so that a phone shows the steps before the prompt. */}
@@ -70,9 +76,7 @@ export function HowToUse() {
         </div>
 
         <h3 className="mt-(--space-section) text-title">{HOW_TO_USE.examplesTitle}</h3>
-        {/* Scrolls sideways on phones. Browsers make such a list focusable themselves, and a tabIndex
-            would add an empty stop on desktop, where it does not scroll. */}
-        <ul className="requests max-md:bleed max-md:shelf">
+        <ul className="requests">
           {EXAMPLE_REQUESTS.map(({ title, request }, i) => (
             <li key={title} style={{ "--n": i } as CSSProperties}>
               <Bubble tail={i % 2 ? "right" : "left"}>

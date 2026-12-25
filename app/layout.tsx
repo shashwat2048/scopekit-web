@@ -1,4 +1,5 @@
 import { Footer } from "@/components/site/Footer";
+import { HashFocus } from "@/components/site/HashFocus";
 import { Nav } from "@/components/site/Nav";
 import { rootMetadata } from "@/lib/seo";
 import { fontVariables } from "./fonts";
@@ -16,6 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to the content
         </a>
         <Nav />
+        <HashFocus />
         <main id="main" tabIndex={-1}>
           {children}
         </main>

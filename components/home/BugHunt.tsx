@@ -107,7 +107,7 @@ export function BugHunt({ still }: { still?: string }) {
       </Container>
 
       <Container stage className="mt-(--space-head)">
-        <div className="hunt-window">
+        <div id="play" className="hunt-window">
         <div className="hunt-stage panel on-cream">
           <SceneFrame still={still} alt="" className="absolute inset-0">
             <BugHuntScene found={found} revealed={revealed} onFind={find} />
@@ -121,7 +121,7 @@ export function BugHunt({ still }: { still?: string }) {
         </div>
           {/* Over the empty corner of the town on wide screens, right under it on phones. */}
           <div className="hunt-note on-cream">
-            <Finding note={note} endTitle={over ? endTitle : undefined} />
+            <Finding note={note} end={over ? (done ? BUG_HUNT.end.card : BUG_HUNT.end.revealedCard) : undefined} />
           </div>
         </div>
         <p className="mt-3 max-w-none text-small text-fg-muted">{BUG_HUNT.agentNote}</p>
@@ -198,12 +198,12 @@ export function BugHunt({ still }: { still?: string }) {
   );
 }
 
-function Finding({ note, endTitle }: { note: Note; endTitle?: string }) {
+function Finding({ note, end }: { note: Note; end?: string }) {
   if (!note) {
-    if (!endTitle) return <p>{BUG_HUNT.instructions}</p>;
+    if (!end) return <p>{BUG_HUNT.instructions}</p>;
     return (
       <div key="end" className="state-in">
-        <p className="display text-heading">{endTitle}</p>
+        <p className="display text-heading">{end}</p>
         <a href="#hunt-result" className="link mt-2 inline-block py-1">
           {BUG_HUNT.end.jump}
         </a>
@@ -223,7 +223,7 @@ function Finding({ note, endTitle }: { note: Note; endTitle?: string }) {
   return (
     <div key={bug.id} className="state-in">
       <h3 className="text-heading">{bug.title}</h3>
-      <p className="mt-2 text-small">{bug.what}</p>
+      <p className="mt-2">{bug.short}</p>
       <a href={`#check-${bug.check}`} className="link mt-2 inline-block py-1 text-small">
         Caught by: {CHECKS.items[bug.check - 1].title}
       </a>

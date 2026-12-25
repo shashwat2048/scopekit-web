@@ -13,7 +13,7 @@ export default function NotFound() {
           <p className="mt-6 text-lead">The cat checked twice. This page moved, or it never existed.</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Button href="/">Back to the start</Button>
-            <Button href="/#bug-hunt" variant="outline">
+            <Button href="/#play" variant="outline">
               Play the bug hunt
             </Button>
           </div>

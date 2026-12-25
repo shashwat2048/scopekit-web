@@ -33,9 +33,9 @@ export const NAV: Action[] = [
 export const HERO = {
   headline: "Your agent fixed the bug. Which one?",
   sentence:
-    "ScopeKit gives your AI coding agent four checks for the related bugs you didn't know to ask about.",
+    "ScopeKit is a free checklist for AI coding agents. When they fix one bug, it sends them looking for the others hiding nearby.",
   primary: { label: "Get the setup prompt", href: "/#setup" } satisfies Action,
-  secondary: { label: "Play the bug hunt", href: "/#bug-hunt" } satisfies Action,
+  secondary: { label: "Play the bug hunt", href: "/#play" } satisfies Action,
   proof: { label: "Caught 34 of 35 bugs the agent missed.", href: "/benchmarks" } satisfies Action,
   worksWith: "Works with Claude Code, Cursor, Codex, Copilot CLI and Gemini CLI.",
   note: "Free, open source and local. You need Git and Python 3.10+.",
@@ -46,8 +46,8 @@ export const HERO = {
 export const WHAT_IT_IS = {
   title: "What is ScopeKit?",
   paragraphs: [
-    "Coding agents are good at fixing the bug you describe. They can miss the same bug in the function next door.",
-    "ScopeKit is a short rule your agent reads. When a change touches money, stock, balances or other shared state, the rule tells it to run four checks before it says done. Other changes skip them.",
+    "Coding agents are good at fixing the bug you describe. They can miss the same bug in another part of your code.",
+    "ScopeKit is a short rule your agent reads. When a change touches money, stock, bookings or anything else two people can change at once, the rule tells it to run four checks before it says done. Other changes skip them.",
     "It also comes with local commands for finding your way around a repository, and 27 optional workflows.",
   ],
 };
@@ -68,8 +68,8 @@ export const WHO_ITS_FOR = {
       body: "“Use a transaction. Think about retries.” Put it in once and stop repeating yourself.",
     },
     {
-      title: "You just opened a repo you've never seen",
-      body: "Ask where a request enters and which test to read first. The commands help your agent look it up.",
+      title: "You pay people who build with AI",
+      body: "Oversold stock, double charges, a refund that goes out twice. These are the bugs it looks for. Send your developers this page.",
     },
   ],
   notFor: {
@@ -93,7 +93,7 @@ export type Check = {
   body: string;
   /** Tiny concrete example, all from the points-transfer test app except 3. */
   example: string;
-  /** Exact wording from core/awareness.md. */
+  /** Wording from core/awareness.md on the main branch. */
   rule: string;
 };
 
@@ -103,24 +103,26 @@ export const CHECKS: {
   items: Check[];
   after: string;
   ruleLabel: string;
+  ruleIntro: string;
+  copyLabel: string;
   source: Action;
 } = {
   title: "Four questions before “done”",
-  intro: "This is the whole trick. Your agent works through these when a change touches shared state.",
+  intro: "This is the whole trick. Your agent asks itself these when a change touches money, stock or anything else people share.",
   items: [
     {
       number: 1,
       title: "Who else writes this?",
       body: "Find every function that changes the same data, and fix the same fault there too.",
-      example: "You fixed transfer(). merge() writes the same points and has the same hole.",
+      example: "You fixed transfer(). merge() changes the same points and has the same bug.",
       rule: "Find every function that writes the same data. Fix the same fault there too.",
     },
     {
       number: 2,
       title: "What if two run at once?",
-      body: "Assume two processes hit the code together. Read and write in one transaction, or make the update conditional and check that it changed a row.",
+      body: "Assume two requests arrive at the same moment. Check the balance inside the update itself, or lock it before reading.",
       example: "Two sends both read 50 points and both take off 20. The balance says 30. It should say 10.",
-      rule: "Assume two processes run the code at once. Read and write inside one write transaction, or use a conditional update and check the affected row count.",
+      rule: "Assume two processes run the code at once. Use a conditional update and check the affected row count, or lock before you read (SELECT ... FOR UPDATE, SQLite BEGIN IMMEDIATE). A transaction alone is not enough.",
     },
     {
       number: 3,
@@ -139,9 +141,21 @@ export const CHECKS: {
   ],
   after:
     "Then it reproduces each one that applies with a short test, and says which ones it did not cover.",
-  ruleLabel: "The exact rule",
-  source: { label: "Read the full rule", href: `${GITHUB}/blob/v2.1.2/core/awareness.md` },
+  ruleLabel: "Just want the four checks?",
+  ruleIntro: "Paste them into the file your agent reads, such as CLAUDE.md or AGENTS.md. No install, no Python.",
+  copyLabel: "Copy the four checks",
+  source: { label: "See the rule on GitHub", href: `${GITHUB}/blob/main/core/awareness.md` },
 };
+
+/** The checklist as plain text, for people who would rather paste it than install anything. */
+export const CHECKLIST = `## Before you finish a fix
+
+When a change touches money, stock, balances, limited capacity or other shared state, do these before you finish, even if the request does not mention them. Skip them for other changes.
+
+${CHECKS.items.map((check) => `${check.number}. ${check.rule}`).join("\n")}
+
+Reproduce each one that applies with a short test. Say which ones you did not cover.
+`;
 
 export const PROOF = {
   title: "Both fixed the bug. One kept looking.",
@@ -172,7 +186,7 @@ export const PROOF = {
 export const HOW_TO_USE = {
   title: "How to use ScopeKit",
   intro:
-    "Pick a mode and paste its prompt into your coding agent. The agent does the setup. If you're unsure, choose Aware. It's the one that carries the four checks.",
+    "Paste one prompt into your coding agent and it does the setup. If you're unsure, choose Aware. It's the one that carries the four checks.",
   steps: [
     {
       title: "Open your project in your agent",

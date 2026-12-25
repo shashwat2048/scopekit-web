@@ -46,6 +46,7 @@ export type Round = RoundCopy & {
   sessions: Session[];
 };
 
+/** Haiku is the small, fast Claude model and Opus the large one. The page says so once. */
 const HAIKU = "Haiku 5.5";
 const OPUS = "Opus 5.6";
 const PLAIN = "Plain Claude Code";
@@ -242,7 +243,7 @@ export const BENCHMARK_PAGE = {
     title: "97 to 100 percent, every round",
     lead: "That's how many related failures the agent caught with today's checklist, newest round first. Without it, the same agent caught 0 to 88 percent.",
     body: "A round counts as a clear win only with at least 20 points more related failures caught, p below 0.05, and no harm to the requested fix.",
-    pExplainer: "p is the chance of seeing a gap this large if the rule did nothing. Smaller is stronger.",
+    pExplainer: "p is the chance of seeing a gap this large if the rule did nothing. Smaller is stronger. Haiku is Claude's small, fast model and Opus its large one.",
   },
   earlier: {
     title: "Earlier versions",

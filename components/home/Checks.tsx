@@ -1,5 +1,5 @@
-import { Container, Section } from "@/components/ui";
-import { CHECKS } from "@/content/home";
+import { Container, CopyButton, Section } from "@/components/ui";
+import { CHECKLIST, CHECKS } from "@/content/home";
 import { ChecksStage } from "./ChecksStage";
 import { still } from "./still";
 
@@ -14,9 +14,13 @@ export function Checks() {
         <Container className="grid-page">
           <div className="lg:col-span-5">
             <h3 className="text-title">{CHECKS.ruleLabel}</h3>
-            <a href={CHECKS.source.href} className="link mt-5 inline-block py-1">
-              {CHECKS.source.label}
-            </a>
+            <p className="mt-5 text-lead">{CHECKS.ruleIntro}</p>
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <CopyButton text={CHECKLIST} label={CHECKS.copyLabel} />
+              <a href={CHECKS.source.href} className="link py-1">
+                {CHECKS.source.label}
+              </a>
+            </div>
           </div>
           <ol className="rule-list slab on-lime straddle-object lg:col-span-7">
             {CHECKS.items.map((check) => (

@@ -192,10 +192,13 @@ export function createHunt({ kit, gl, element, reduced, wake }: StageContext): H
       const fx = width ? lens.x.value / size.w : 0, fy = height ? lens.y.value / size.h : 0;
       size.w = width;
       size.h = height;
-      size.r = clamp(Math.min(width, height) * 0.18, 54, 124);
+      // A finger covers more than a cursor, so a phone gets a smaller lens and a bigger catch.
+      size.r = width < 600 ? 52 : clamp(Math.min(width, height) * 0.18, 54, 124);
       const unit = Math.max((HALF.w * 2) / width, (HALF.up + HALF.down) / height);
-      camera.left = (-unit * width) / 2;
-      camera.right = -camera.left;
+      // On wide screens the town stands a little to the right, clear of the card in the corner.
+      const aside = width > 760 ? unit * width * 0.055 : 0;
+      camera.left = (-unit * width) / 2 - aside;
+      camera.right = (unit * width) / 2 - aside;
       const mid = (HALF.up - HALF.down) / 2;
       camera.top = mid + (unit * height) / 2;
       camera.bottom = mid - (unit * height) / 2;
@@ -215,7 +218,7 @@ export function createHunt({ kit, gl, element, reduced, wake }: StageContext): H
       kit.measure(camera, height, line, line * 1.9);
       for (const b of bugs) toScreen(b.base, b.screen);
       if (!placed) {
-        // It starts beside the send button, close enough to show the trick.
+        // It starts beside the send button with that bug in view, which shows the trick.
         const start = bugs[3].screen;
         aim.set(start.x - size.r * 0.3, start.y - size.r * 0.1);
         lens.x.snap(aim.x);
@@ -250,8 +253,8 @@ export function createHunt({ kit, gl, element, reduced, wake }: StageContext): H
       if (!used && !reduced && !all) {
         const start = bugs[3].screen;
         aim.set(
-          start.x - size.r * 0.2 + Math.sin(time * 0.55) * size.r * 0.9,
-          start.y - size.r * 0.35 + Math.sin(time * 0.83 + 1) * size.r * 0.5,
+          start.x - size.r * 0.1 + Math.sin(time * 0.55) * size.r * 0.3,
+          start.y - size.r * 0.1 + Math.sin(time * 0.83 + 1) * size.r * 0.2,
         );
       }
       if (reduced) {
@@ -329,7 +332,9 @@ export function createHunt({ kit, gl, element, reduced, wake }: StageContext): H
     dispose() {
       stage.attach(null);
       element.removeEventListener("pointermove", onMove);
+      element.removeEventListener("pointerdown", onDown);
       element.removeEventListener("click", onTap);
+      clearTimeout(pounce);
       element.style.cursor = "";
       target.dispose();
       scene.clear();
@@ -371,11 +376,35 @@ export function createHunt({ kit, gl, element, reduced, wake }: StageContext): H
       const d = Math.min(seen.distanceTo(at), b.screen.distanceTo(at));
       if (d < near) [best, near] = [b, d];
     }
-    if (best && inLens) {
+    const take = (b: (typeof bugs)[number]) => {
       used = true;
-      asked.set(best.id, 2);
-      stage.onFind(best.id);
-    } else moveTo(at.x, at.y);
+      asked.set(b.id, 2);
+      stage.onFind(b.id);
+    };
+    if (best && inLens) {
+      take(best);
+      return;
+    }
+    moveTo(at.x, at.y);
+    if (!byTouch) return;
+    // A finger has no hover: a tap right on a hiding place looks there and catches in one go.
+    let under: (typeof bugs)[number] | undefined;
+    let reach = 44;
+    for (const b of bugs) {
+      if (fixed.has(b.id) || asked.has(b.id)) continue;
+      const d = b.screen.distanceTo(at);
+      if (d < reach) [under, reach] = [b, d];
+    }
+    if (!under) return;
+    const caught = under;
+    clearTimeout(pounce);
+    pounce = setTimeout(() => !open && !fixed.has(caught.id) && take(caught), reduced ? 0 : 420);
+  };
+
+  let byTouch = false;
+  let pounce: ReturnType<typeof setTimeout> | undefined;
+  const onDown = (e: PointerEvent) => {
+    byTouch = e.pointerType !== "mouse";
   };
 
   // Touch: only the lens itself can be dragged, so a swipe anywhere else still scrolls the page.
@@ -405,6 +434,7 @@ export function createHunt({ kit, gl, element, reduced, wake }: StageContext): H
   }
 
   element.addEventListener("pointermove", onMove, { passive: true });
+  element.addEventListener("pointerdown", onDown, { passive: true });
   element.addEventListener("click", onTap);
   if (matchMedia("(pointer: fine)").matches) element.style.cursor = "none";
   return stage;

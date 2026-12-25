@@ -39,6 +39,38 @@
     pointer-events: none;
   }
 
+  /* A band for the menu once the page moves, so nothing ever runs through the links. */
+  .nav::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    height: var(--nav-h);
+    border-bottom: var(--stroke) solid var(--ink);
+    background-color: var(--cream);
+    opacity: 0;
+    transform: translateY(-100%);
+    transition:
+      transform var(--dur-move) var(--ease-out),
+      opacity var(--dur-move) var(--ease-out);
+  }
+
+  .nav[data-scrolled]::before {
+    opacity: 1;
+    transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .nav::before {
+      transition: none;
+    }
+  }
+
+  /* Focus lands on a section after a jump link. The section itself needs no ring. */
+  [tabindex="-1"]:focus {
+    outline: none;
+  }
+
   .nav-row {
     display: grid;
     grid-template-columns: 1fr auto;
