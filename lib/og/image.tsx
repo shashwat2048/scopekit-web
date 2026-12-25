@@ -9,18 +9,16 @@ export const ogSize = { width: 1200, height: 630 };
 
 const file = (name: string) => readFile(join(process.cwd(), "lib/og", name));
 // Fraunces is mapped to its plain b, d, h, k, l, v and w here, because next/og skips the feature browsers use for that.
-const [display, body, lockup, plane, hero] = await Promise.all([
+const [display, body, plane, hero] = await Promise.all([
   file("Fraunces-BlackItalic.ttf"),
   file("Onest-SemiBold.ttf"),
-  file("lockup.png"),
   file("plane.png"),
   file("hero.png"),
 ]);
 const dataUrl = (png: Buffer) => `data:image/png;base64,${png.toString("base64")}`;
 
-/** Natural sizes: lockup 1200x504, plane 700x663, hero 1000x667 (the still in public/three, as a PNG). */
+/** Natural sizes: plane 700x663, hero 1000x667 (the still in public/three, as a PNG). */
 export const ART = {
-  lockup: { src: dataUrl(lockup), ratio: 1200 / 504 },
   plane: { src: dataUrl(plane), ratio: 700 / 663 },
   hero: { src: dataUrl(hero), ratio: 1000 / 667 },
 };

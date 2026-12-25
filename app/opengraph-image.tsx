@@ -5,6 +5,20 @@ export const alt =
 export const size = ogSize;
 export const contentType = "image/png";
 
+/** The logo's lettering without its cat, because the picture already has one. The outline is a thicker copy behind. */
+function Wordmark() {
+  return (
+    <div style={{ display: "flex", position: "relative", marginLeft: 6, marginBottom: 10 }}>
+      <div style={{ display: "flex", color: OG.ink, WebkitTextStroke: `18px ${OG.ink}` }}>
+        <Headline size={94}>ScopeKit</Headline>
+      </div>
+      <div style={{ display: "flex", position: "absolute", left: 0, top: 0, color: OG.cream }}>
+        <Headline size={94}>ScopeKit</Headline>
+      </div>
+    </div>
+  );
+}
+
 // The first screen of the site as a picture. The middle carries the message, because some apps crop to a square.
 export default function Image() {
   return ogImage(
@@ -20,7 +34,7 @@ export default function Image() {
         <Art name="hero" width={715} />
       </div>
       <div style={{ position: "absolute", right: 48, bottom: 44, width: 410, display: "flex", flexDirection: "column", gap: 20 }}>
-        <Art name="lockup" width={330} />
+        <Wordmark />
         <div style={{ display: "flex", fontSize: 31, lineHeight: 1.25 }}>Find the five bugs your AI agent left behind.</div>
         <div
           style={{
