@@ -140,7 +140,8 @@ export function ToonStage<S extends Stage>({ label, still, create, stageRef, cla
         <Image src={still} alt="" fill unoptimized style={{ objectFit: "contain" }} />
       )}
       {live && (
-        <div style={{ position: "absolute", inset: 0, opacity: ready ? 1 : 0, transition: "opacity 250ms ease-out" }}>
+        // The page keeps its still on show until this says that the scene has drawn (home.css).
+        <div data-scene-ready={ready || undefined} style={{ position: "absolute", inset: 0, opacity: ready ? 1 : 0, transition: "opacity 250ms ease-out" }}>
           <Canvas
             flat
             dpr={[1, 1.75]}

@@ -47,7 +47,8 @@ export const rootMetadata: Metadata = {
   creator: SITE.author,
   publisher: SITE.author,
   verification: {
-    ...(process.env.GOOGLE_SITE_VERIFICATION && { google: process.env.GOOGLE_SITE_VERIFICATION }),
+    // Shows Google Search Console who runs the site. It is public, and so is the matching file in public/. Keep both.
+    google: process.env.GOOGLE_SITE_VERIFICATION ?? "h7EtCPDnSokLBIVxUToNzY97oRUoze7Mck2g1k3ulvA",
     ...(process.env.BING_SITE_VERIFICATION && {
       other: { "msvalidate.01": process.env.BING_SITE_VERIFICATION },
     }),

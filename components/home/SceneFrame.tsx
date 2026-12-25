@@ -4,13 +4,20 @@ import Image from "next/image";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { cx } from "@/components/ui";
 
-type SceneFrameProps = { still?: string; alt: string; className?: string; children: ReactNode };
+type SceneFrameProps = {
+  still?: string;
+  alt: string;
+  className?: string;
+  /** On the first screen: fetch the still at once, ahead of the scripts. */
+  first?: boolean;
+  children: ReactNode;
+};
 
 /**
  * Holds a 3D scene. The scene exists only while the frame is within about half a screen of the
  * viewport, so its code loads late and no more than two canvases are ever alive.
  */
-export function SceneFrame({ still, alt, className, children }: SceneFrameProps) {
+export function SceneFrame({ still, alt, className, first, children }: SceneFrameProps) {
   const frame = useRef<HTMLDivElement>(null);
   const [near, setNear] = useState(false);
 
@@ -34,7 +41,7 @@ export function SceneFrame({ still, alt, className, children }: SceneFrameProps)
 
   return (
     <div ref={frame} className={cx("scene", className)}>
-      {still && <Image src={still} alt={near ? "" : alt} fill unoptimized className="scene-still" />}
+      {still && <Image src={still} alt={near ? "" : alt} fill unoptimized preload={first} fetchPriority={first ? "high" : undefined} className="scene-still" />}
       {near && children}
     </div>
   );

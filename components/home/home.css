@@ -8,11 +8,11 @@
 
   .scene-still {
     object-fit: contain;
-    transition: opacity 200ms var(--ease-out) 500ms;
+    transition: opacity 200ms var(--ease-out) 250ms;
   }
 
-  /* The live scene fades in over the still, then the still steps aside. */
-  .scene:has(canvas) .scene-still {
+  /* The live scene fades in over the still, and only then does the still step aside. */
+  .scene:has([data-scene-ready]) .scene-still {
     opacity: 0;
   }
 

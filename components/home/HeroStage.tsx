@@ -18,7 +18,7 @@ export function HeroStage({ still }: { still?: string }) {
   }, []);
 
   return (
-    <SceneFrame still={still} alt={HERO.sceneAlt} className="hero-scene">
+    <SceneFrame still={still} alt={HERO.sceneAlt} className="hero-scene" first>
       <HeroScene />
     </SceneFrame>
   );
