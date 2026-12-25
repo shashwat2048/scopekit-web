@@ -1,4 +1,4 @@
-// The prompts are copied byte for byte from the ScopeKit 2.1.2 README. Do not edit them here.
+// The prompts are copied byte for byte from the ScopeKit 2.1.3 README. Do not edit them here.
 
 export type ModeId = "aware" | "complete" | "standalone";
 
@@ -19,12 +19,12 @@ const AWARE_PROMPT = `Set up ScopeKit Aware for me across projects. Do not chang
 1. Check for Git and Python 3.10+. Stop if either is missing.
 2. Clone https://github.com/shashwat2048/scopekit to ~/scopekit.
    If it exists, confirm its origin is that repository and reuse it.
-   If it is older than 2.1.2 with no local changes on main, run
+   If it is older than 2.1.3 with no local changes on main, run
    git pull --ff-only. Never overwrite local work.
 3. Read kit.py and engine/install.py there before running them. Below,
    KIT means: python3 -I ~/scopekit/kit.py
    On Windows: py -3 -I "$HOME\\scopekit\\kit.py"
-   Run KIT --version. Stop if it is below 2.1.2.
+   Run KIT --version. Stop if it is below 2.1.3.
 4. Run KIT doctor --global to detect my clients and any existing install.
    Check this project's AGENTS.md, .claude/rules and .scopekit for
    ScopeKit content too. Report any overlap and leave it in place.
@@ -46,12 +46,12 @@ const COMPLETE_PROMPT = `Set up ScopeKit Complete in this Git project only.
 1. Check for Git and Python 3.10+. Stop if either is missing.
 2. Clone https://github.com/shashwat2048/scopekit.git to ~/scopekit,
    outside this project. If it exists, confirm its origin is that
-   repository and reuse it. If it is older than 2.1.2 with no local
+   repository and reuse it. If it is older than 2.1.3 with no local
    changes on main, run git pull --ff-only. Never overwrite local work.
 3. Read kit.py and engine/install.py there before running them. Below,
    KIT means: python3 -I ~/scopekit/kit.py
    On Windows: py -3 -I "$HOME\\scopekit\\kit.py"
-   Run KIT --version. Stop if it is below 2.1.2.
+   Run KIT --version. Stop if it is below 2.1.3.
 4. From the project root run KIT doctor and KIT doctor --global. If either
    shows a receipt or bundle, or .scopekit exists here, stop and explain
    my options. Do not change that install.
@@ -120,7 +120,7 @@ export const MODES: Mode[] = [
     adds: "One short personal rule per client",
     description:
       "Your agent gets the rule with the four checks. It also learns where the ScopeKit commands are, and decides when to use them.",
-    note: "This is the rule I benchmarked. Keep the ~/scopekit folder afterwards, because the rule points to it.",
+    note: "This is the one with the four checks. Keep the ~/scopekit folder afterwards, because the rule points to it.",
     prompt: AWARE_PROMPT,
   },
   {
@@ -183,12 +183,12 @@ export const COMPATIBILITY: { title: string; rows: ClientSupport[]; note: string
     },
   ],
   note: "“Automatic” means ScopeKit writes the file that client is documented to read. Each client decides whether to load it, so confirm in a new chat. So far I've measured results in Claude Code.",
-  href: "https://github.com/shashwat2048/scopekit/blob/v2.1.2/docs/COMPATIBILITY.md",
+  href: "https://github.com/shashwat2048/scopekit/blob/v2.1.3/docs/COMPATIBILITY.md",
 };
 
 export const REQUIREMENTS = {
   title: "What you need",
   items: ["Git", "Python 3.10 or newer", "A coding agent that can run terminal commands"],
   note: "Tested locally on macOS, with CI jobs for macOS, Linux and Windows. Check the verification report before relying on Windows.",
-  href: "https://github.com/shashwat2048/scopekit/blob/v2.1.2/VERIFICATION.md",
+  href: "https://github.com/shashwat2048/scopekit/blob/v2.1.3/VERIFICATION.md",
 };

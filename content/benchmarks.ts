@@ -187,7 +187,7 @@ function join(copy: RoundCopy): Round {
 /** The seven comparisons in the published table, newest first. */
 const ROUNDS: Round[] = MAIN.map(join);
 
-/** The checklist that ships today: the 2.1.2 rule, and the same four checks on their own. */
+/** The 2.1.2 rule, and the same four checks on their own. 2.1.3 only rewords the second check. */
 const CURRENT = ["r4", "r3", "r2-checklist-haiku", "r2-checklist-opus"];
 export const CHECKLIST_ROUNDS = ROUNDS.filter((round) => CURRENT.includes(round.id));
 /** Older versions of ScopeKit, and wording we did not keep. */
@@ -241,13 +241,13 @@ export const BENCHMARK_PAGE = {
   },
   rounds: {
     title: "97 to 100 percent, every round",
-    lead: "That's how many related failures the agent caught with today's checklist, newest round first. Without it, the same agent caught 0 to 88 percent.",
+    lead: "That's how many related failures the agent caught with the 2.1.2 checklist, newest round first. Without it, the same agent caught 0 to 88 percent.",
     body: "A round counts as a clear win only with at least 20 points more related failures caught, p below 0.05, and no harm to the requested fix.",
     pExplainer: "p is the chance of seeing a gap this large if the rule did nothing. Smaller is stronger. Haiku is Claude's small, fast model and Opus its large one.",
   },
   earlier: {
     title: "Earlier versions",
-    body: "Versions 1.3.0 and 2.1.1 showed no benefit. What I learned from them became the 2.1.2 checklist.",
+    body: "Versions 1.3.0 and 2.1.1 showed no benefit. What I learned from them became the 2.1.2 checklist. Version 2.1.3 makes its second check safer for databases such as PostgreSQL.",
     action: { label: "Read how it got here", href: "/story" },
   },
   otherTitle: "Smaller comparisons",

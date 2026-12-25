@@ -6,7 +6,7 @@ export type Action = { label: string; href: string };
 const GITHUB = "https://github.com/shashwat2048/scopekit";
 const AGENSI = "https://agensi.io/skills/scopekit";
 const YOUTUBE = "https://www.youtube.com/@shashwatshinghal2048";
-const RELEASE = `${GITHUB}/releases/tag/v2.1.2`;
+const RELEASE = `${GITHUB}/releases/tag/v2.1.3`;
 
 /** Section ids on the homepage. Links across the site use these. */
 export const SECTION_IDS = {
@@ -122,7 +122,7 @@ export const CHECKS: {
       title: "What if two run at once?",
       body: "Assume two requests arrive at the same moment. Check the balance inside the update itself, or lock it before reading.",
       example: "Two sends both read 50 points and both take off 20. The balance says 30. It should say 10.",
-      rule: "Assume two processes run the code at once. Use a conditional update and check the affected row count, or lock before you read (SELECT ... FOR UPDATE, SQLite BEGIN IMMEDIATE). A transaction alone is not enough.",
+      rule: "Assume two processes run the code at once. Use a conditional update and check the affected row count, a unique constraint, or a lock before the read (SELECT ... FOR UPDATE, SQLite BEGIN IMMEDIATE). Plain transactions are not enough.",
     },
     {
       number: 3,
@@ -397,7 +397,7 @@ export const FOOTER = {
       links: [
         { label: "GitHub", href: GITHUB },
         { label: "Agensi", href: AGENSI },
-        { label: "Release 2.1.2", href: RELEASE },
+        { label: "Release 2.1.3", href: RELEASE },
       ],
     },
     {
