@@ -55,11 +55,20 @@ export const rootMetadata: Metadata = {
   },
 };
 
+/** The home page in a shared link. */
+const HOME_SHARE = {
+  title: "Your agent fixed the bug. Which one? | ScopeKit",
+  description:
+    "A free checklist that sends AI coding agents looking for the related bugs nobody reported. Play the bug hunt and find all five.",
+};
+
 /** Each page: `export const metadata = pageMetadata("/story")`. The images come from opengraph-image.tsx. */
 export function pageMetadata(path: PagePath): Metadata {
   const { title, description } = PAGES[path];
   const url = absoluteUrl(path);
-  const shared = { title, description, url, siteName: SITE.name, locale: "en_US" };
+  // A link in a chat has to make people curious. A search result has to say what the thing is.
+  const share = path === "/" ? HOME_SHARE : { title, description };
+  const shared = { ...share, url, siteName: SITE.name, locale: "en_US" };
   const openGraph: Metadata["openGraph"] =
     path === "/story"
       ? { ...shared, type: "article", authors: [absoluteUrl("/shashwat-shinghal")] }
@@ -72,6 +81,6 @@ export function pageMetadata(path: PagePath): Metadata {
     description,
     alternates: { canonical: url },
     openGraph,
-    twitter: { card: "summary_large_image", title, description },
+    twitter: { card: "summary_large_image", ...share },
   };
 }
