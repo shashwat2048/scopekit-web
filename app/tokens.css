@@ -1,0 +1,144 @@
+/*
+ * ScopeKit colour tokens. Rules, sequences and measured contrast: design/COLOR.md
+ * Imported by globals.css after Tailwind. Every colour on the site comes from here.
+ */
+
+:root {
+  /* Brand fields, sampled from the two logos */
+  --lime: #bcfc48;
+  --ink: #101116;
+  --cream: #fff1d9;
+  --orange: #ff5414;
+  --gold: #ffca57;
+  --peach: #f9a98b; /* ears and cheeks, small shapes only */
+  --violet: #9b8cff; /* the telescope, nothing else */
+
+  /* One step down from a field: a panel, a pressed state, a flat shadow */
+  --lime-deep: #93db1f;
+  --cream-deep: #f3dfbe;
+  --orange-deep: #e84300; /* the button on cream */
+  --ink-soft: #24252f; /* a raised panel on ink */
+  --ink-line: #7c7b90; /* outlines on ink */
+}
+
+/*
+ * Grounds. Each class sets the whole set, so they nest safely.
+ * :root shares the cream values, so text outside a ground is still correct.
+ * Charts sit on cream or ink only. On lime, orange or gold, nest an .on-cream panel.
+ */
+:root,
+.on-cream {
+  color-scheme: light;
+  --bg: var(--cream);
+  --panel: var(--cream-deep);
+  --fg: var(--ink);
+  --fg-muted: #574e3f;
+  --line: var(--ink);
+  --accent: var(--orange-deep);
+  --accent-fg: var(--ink);
+  --focus: var(--ink);
+}
+
+:root,
+.on-cream,
+.on-lime,
+.on-orange,
+.on-gold {
+  --chart-without: #9c0f48;
+  --chart-with: #318b04;
+  --chart-cost: #e84300;
+  --chart-grid: #dccaa9;
+}
+
+.on-lime {
+  color-scheme: light;
+  --bg: var(--lime);
+  --panel: var(--lime-deep);
+  --fg: var(--ink);
+  --fg-muted: #33420f;
+  --line: var(--ink);
+  --accent: var(--ink);
+  --accent-fg: var(--lime);
+  --focus: var(--ink);
+}
+
+.on-orange {
+  color-scheme: light;
+  --bg: var(--orange);
+  --panel: var(--cream);
+  --fg: var(--ink);
+  --fg-muted: #381204;
+  --line: var(--ink);
+  --accent: var(--ink);
+  --accent-fg: var(--cream);
+  --focus: var(--ink);
+}
+
+.on-gold {
+  color-scheme: light;
+  --bg: var(--gold);
+  --panel: var(--cream);
+  --fg: var(--ink);
+  --fg-muted: #4a3509;
+  --line: var(--ink);
+  --accent: var(--ink);
+  --accent-fg: var(--gold);
+  --focus: var(--ink);
+}
+
+.on-ink {
+  color-scheme: dark;
+  --bg: var(--ink);
+  --panel: var(--ink-soft);
+  --fg: var(--cream);
+  --fg-muted: #b9b6c6;
+  --line: var(--ink-line);
+  --accent: var(--lime);
+  --accent-fg: var(--ink);
+  --focus: var(--gold);
+  --chart-without: #d1265f;
+  --chart-with: #4b9d00;
+  --chart-cost: #ff5414;
+  --chart-grid: #34353f;
+}
+
+.on-lime,
+.on-ink,
+.on-cream,
+.on-orange,
+.on-gold {
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+/* Tailwind: bg-lime, text-fg-muted, border-line, bg-accent, fill-chart-with and so on */
+@theme inline {
+  --color-*: initial; /* removes the stock palette, so bg-purple-500 cannot happen */
+
+  --color-lime: var(--lime);
+  --color-lime-deep: var(--lime-deep);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-line: var(--ink-line);
+  --color-cream: var(--cream);
+  --color-cream-deep: var(--cream-deep);
+  --color-orange: var(--orange);
+  --color-orange-deep: var(--orange-deep);
+  --color-gold: var(--gold);
+  --color-peach: var(--peach);
+  --color-violet: var(--violet);
+
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-focus: var(--focus);
+
+  --color-chart-without: var(--chart-without);
+  --color-chart-with: var(--chart-with);
+  --color-chart-cost: var(--chart-cost);
+  --color-chart-grid: var(--chart-grid);
+}

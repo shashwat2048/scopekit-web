@@ -1,0 +1,862 @@
+/* Hallmark · v2.0.0 · theme: custom · idea: "a cat with a telescope finds the bugs your agent left behind" · vibe: "a toy box with a serious instrument in it" · genre: playful · posture: drenched, the section is the colour, because both logos are flat colour fields · faces: Fraunces 900 italic SOFT 100, the wordmark's own face, over Onest, DM Mono for code · axes: mid/italic-serif-soft/multi · hero: headline staggered across the top, the cat huge at bottom left and over the edge, copy bottom right · signature: the bug hunt · fonts and colours: app/fonts.ts, app/tokens.css */
+/* waive 38ii: headings are whole-line italic because the ScopeKit wordmark is */
+@import "tailwindcss";
+@import "./tokens.css";
+
+/* The whole system is described in design/DESIGN.md. Page styles live with their page. */
+
+/* The names match the ones next/font sets, so this block must not print them again. */
+@theme inline reference {
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+/* Type, sizes far apart. Tailwind: text-hero, text-title, text-shout, text-heading, text-lead, text-base, text-small, text-mega */
+@theme static {
+  --text-*: initial;
+  --text-mega: clamp(6.5rem, 1rem + 24vw, 23rem);
+  --text-mega--line-height: 0.8;
+  --text-hero: clamp(2.75rem, 13.5vw, 6.5rem); /* reset from 64rem up, below */
+  --text-hero--line-height: 1;
+  --text-title: clamp(2.4rem, 1.35rem + 4.6vw, 5.75rem);
+  --text-title--line-height: 1.02;
+  --text-shout: clamp(1.75rem, 1.2rem + 2.4vw, 3.75rem);
+  --text-shout--line-height: 1.06;
+  --text-heading: clamp(1.5rem, 1.25rem + 1.1vw, 2.25rem);
+  --text-heading--line-height: 1.12;
+  --text-lead: clamp(1.1875rem, 1.1rem + 0.45vw, 1.5rem);
+  --text-lead--line-height: 1.45;
+  --text-base: clamp(1.0625rem, 1.03rem + 0.15vw, 1.1875rem);
+  --text-base--line-height: 1.6;
+  --text-small: 0.9375rem;
+  --text-small--line-height: 1.5;
+
+  /* Tailwind: rounded-key, rounded-slab, rounded-panel. Nested radius = outer minus padding. */
+  --radius-*: initial;
+  --radius-key: 1rem;
+  --radius-slab: 1.5rem;
+  --radius-panel: clamp(1.5rem, 1.1rem + 1.6vw, 2.75rem);
+  --radius-full: 999px;
+
+  --ease-*: initial;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in: cubic-bezier(0.6, 0, 0.9, 0.4);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  /* Toys only: ears, stickers, bubbles. Never on menus, tabs or text. */
+  --ease-boing: linear(0, 0.36 12%, 0.86 26%, 1.08 38%, 1.1 45%, 1.01 62%, 0.985 72%, 1);
+}
+
+:root {
+  --stroke: clamp(2.5px, 2px + 0.12vw, 4px); /* the ink outline */
+  --depth: 8px; /* how far a key or slab stands off the page */
+
+  --gutter: clamp(1.25rem, 0.5rem + 3.4vw, 4rem);
+  --container: 82rem;
+  --container-stage: 104rem; /* the hero and other screens built around one object */
+  --overhang: clamp(3rem, 7.5vw, 8.5rem); /* how far a straddling object hangs into the next ground */
+  --measure: 34rem;
+
+  /* Vertical rhythm. Section padding, head to content, block to block, line to line. */
+  --space-section: clamp(5rem, 3rem + 7.5vw, 10.5rem);
+  --space-head: clamp(2rem, 1.25rem + 2.8vw, 4.5rem);
+  --space-block: clamp(1.5rem, 1.1rem + 1.4vw, 2.5rem);
+  --space-stack: 1rem;
+
+  --dur-press: 90ms;
+  --dur-state: 160ms;
+  --dur-move: 320ms;
+  --dur-toy: 620ms;
+
+  --nav-h: 4.5rem;
+}
+
+/* On a wide screen the home headline fills one line, so it follows the width. */
+@media (min-width: 64rem) {
+  :root {
+    --text-hero: clamp(4.75rem, 7.6vw, 7.75rem);
+  }
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    font-synthesis: none;
+    scroll-padding-top: calc(var(--nav-h) + 1rem);
+    scrollbar-color: var(--ink) var(--cream);
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    font-weight: 450;
+    line-height: var(--text-base--line-height);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-size: var(--text-heading);
+    font-style: italic;
+    font-weight: 900;
+    font-variation-settings: "SOFT" 100;
+    letter-spacing: -0.015em;
+    line-height: var(--text-heading--line-height);
+    min-width: 0;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: var(--text-hero);
+    line-height: var(--text-hero--line-height);
+    letter-spacing: -0.025em;
+  }
+
+  h2 {
+    font-size: var(--text-title);
+    line-height: var(--text-title--line-height);
+    letter-spacing: -0.022em;
+    max-width: 18ch;
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  p {
+    max-width: var(--measure);
+  }
+
+  strong,
+  b,
+  dt,
+  th {
+    font-weight: 700;
+  }
+
+  code,
+  kbd,
+  pre,
+  samp {
+    font-family: var(--font-mono);
+    font-size: 0.92em;
+    font-weight: 400;
+  }
+
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+
+  a,
+  button,
+  summary,
+  [role="tab"] {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+
+  img,
+  svg,
+  canvas {
+    flex-shrink: 0;
+  }
+
+  ::selection {
+    background-color: var(--fg);
+    color: var(--bg);
+  }
+
+  /* Appears at once, on every control. Drawn outside the ink outline so both show. */
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 4px;
+  }
+}
+
+/* ---------- Devices ---------- */
+
+/* Display type off a heading: figures, the wordmark, a pull line. Add a text-* size. */
+@utility display {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 900;
+  font-variation-settings: "SOFT" 100;
+  letter-spacing: -0.02em;
+}
+
+@utility wordmark {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 900;
+  font-variation-settings: "SOFT" 100;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+/* The ink outline from both logos. */
+@utility outlined {
+  border: var(--stroke) solid var(--line);
+}
+
+/* A thing you could pick up: outlined, with a flat side below it. The light is always
+   above, so the side always goes straight down, never diagonally. */
+@utility slab {
+  background-color: var(--panel);
+  border: var(--stroke) solid var(--line);
+  border-radius: var(--radius-slab);
+  box-shadow: 0 var(--depth) 0 0 var(--line);
+}
+
+/* A big quiet area inside a section. Pair it with a ground class to change colour. */
+@utility panel {
+  background-color: var(--bg);
+  border: var(--stroke) solid var(--line);
+  border-radius: var(--radius-panel);
+  color: var(--fg);
+}
+
+/* Die-cut vinyl, from the plane kitten: ink outline, then a cream margin. */
+@utility sticker {
+  display: inline-block;
+  border: var(--stroke) solid var(--ink);
+  border-radius: var(--radius-key);
+  box-shadow:
+    0 0 0 5px var(--cream),
+    0 0 0 6.5px var(--ink);
+  color: var(--ink);
+  rotate: var(--tilt, -4deg);
+}
+
+/* The round view through the telescope. Gold ring between two ink lines. */
+@utility lens {
+  --ring: clamp(8px, 1.1vw, 16px);
+  aspect-ratio: 1;
+  border: var(--stroke) solid var(--ink);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 var(--ring) var(--gold),
+    0 0 0 calc(var(--ring) + var(--stroke)) var(--ink);
+  margin: calc(var(--ring) + var(--stroke));
+  overflow: clip;
+}
+
+/* A text link in running copy. */
+@utility link {
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.14em;
+  text-underline-offset: 0.2em;
+  text-decoration-skip-ink: none;
+  font-weight: 600;
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: var(--fg);
+      color: var(--bg);
+      text-decoration-color: transparent;
+    }
+  }
+
+  &:active {
+    background-color: var(--fg);
+    color: var(--bg);
+  }
+}
+
+/* Swipeable shelf: snaps, bleeds to the screen edge, first item on the container line. */
+@utility shelf {
+  --shelf-inset: max(var(--gutter), (100% - var(--container)) / 2 + var(--gutter));
+  display: flex;
+  gap: clamp(1rem, 0.6rem + 1.4vw, 1.75rem);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding: 1rem var(--shelf-inset) 1.5rem;
+  scroll-padding-inline: var(--shelf-inset);
+  scroll-snap-type: x mandatory;
+  scrollbar-color: var(--fg) transparent;
+
+  & > * {
+    flex-shrink: 0;
+    scroll-snap-align: start;
+  }
+}
+
+/* A full-bleed block that ends on the container's right edge at desktop. */
+@utility bleed {
+  margin-inline: calc(var(--gutter) * -1);
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Component parts (components/ui) ---------- */
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .container-stage {
+    max-width: var(--container-stage);
+  }
+
+  /* Twelve columns from 64rem, one below. Give children lg:col-span-*. */
+  .grid-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-block) clamp(1.25rem, 0.8rem + 1vw, 2rem);
+  }
+
+  @media (min-width: 64rem) {
+    .grid-page {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+  }
+
+  .section {
+    position: relative;
+    padding-block: var(--space-section);
+    border-top: var(--stroke) solid var(--ink);
+  }
+
+  main > .section:first-child {
+    border-top: 0;
+  }
+
+  /* An object across two colour blocks. .straddle goes on the section that owns it,
+     .straddle-object on the object (last in the section), .straddled on the section below. */
+  .straddle {
+    z-index: 1;
+  }
+
+  .straddle-object {
+    margin-bottom: calc(var(--space-section) * -1 - var(--overhang));
+  }
+
+  .straddled {
+    padding-top: calc(var(--space-section) + var(--overhang));
+  }
+
+  /* Edges. The shape sits on the section's top line, filled with its ground. It is inked
+     like the line, so the two read as one drawn stroke. */
+  .edge {
+    position: absolute;
+    bottom: calc(100% - 1px);
+    z-index: 2;
+    display: block;
+    fill: var(--bg);
+    stroke: var(--ink);
+    stroke-width: var(--stroke);
+    stroke-linejoin: round;
+    pointer-events: none;
+  }
+
+  .edge path {
+    vector-effect: non-scaling-stroke;
+  }
+
+  .edge-ears {
+    --ears-w: clamp(7.5rem, 5rem + 9vw, 14rem);
+    left: min(var(--edge-x, 12%), 100% - var(--ears-w) - var(--gutter));
+    width: var(--ears-w);
+    height: auto;
+    view-timeline-name: --ears;
+  }
+
+  .edge-lens,
+  .edge-fold {
+    left: 0;
+    width: 100%;
+    height: clamp(2rem, 6vw, 7rem);
+  }
+
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .edge-ears path {
+        animation: ears-up linear both;
+        animation-timeline: --ears;
+        animation-range: entry 100% cover 38%;
+      }
+    }
+  }
+
+  /* Focus: the heading is a blur until a lens crosses it. Used once on the whole site.
+     Without support, or with reduced motion, it is simply a sharp heading. */
+  .focus {
+    position: relative;
+    max-width: 9.8em; /* keeps the right edge near the text, so the lens never crosses empty space */
+  }
+
+  .focus-blur,
+  .focus-lens {
+    display: none;
+  }
+
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .focus {
+        --lens: 2.3em;
+        --ring: 0.1em;
+        container-type: inline-size;
+        view-timeline-name: --focus;
+      }
+
+      .focus-sharp,
+      .focus-blur,
+      .focus-lens,
+      .focus-lens::before {
+        animation-duration: auto;
+        animation-fill-mode: both;
+        animation-timing-function: linear;
+        animation-timeline: --focus;
+        animation-range: entry 100% cover 42%;
+      }
+
+      .focus-sharp {
+        display: block;
+        animation-name: focus-sharp;
+      }
+
+      .focus-blur {
+        position: absolute;
+        inset: 0;
+        display: block;
+        animation-name: focus-blur;
+      }
+
+      .focus-blur::before {
+        content: attr(data-text);
+        display: block;
+        filter: blur(0.11em);
+      }
+
+      .focus-lens {
+        position: absolute;
+        top: calc(50% - var(--lens) / 2);
+        left: 0;
+        display: block;
+        width: var(--lens);
+        height: var(--lens);
+        overflow: clip;
+        border-radius: 50%;
+        background-color: var(--bg);
+        box-shadow:
+          0 0 0 var(--stroke) var(--ink),
+          0 0 0 calc(var(--stroke) + var(--ring)) var(--gold),
+          0 0 0 calc(var(--stroke) * 2 + var(--ring)) var(--ink);
+        animation-name: focus-lens;
+      }
+
+      .focus-lens::before {
+        content: attr(data-text);
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 100cqw;
+        animation-name: focus-lens-text;
+      }
+    }
+  }
+
+  /* The key: a face that stands on an outlined base. Only the face moves. */
+  .key {
+    --lift: var(--depth);
+    position: relative;
+    display: inline-block;
+    isolation: isolate;
+    border: 0;
+    background: none;
+    padding: var(--depth) 0 0;
+    color: inherit;
+    font-weight: 700;
+    line-height: 1.15;
+    max-width: 100%;
+    white-space: nowrap;
+    text-align: center;
+    text-decoration: none;
+    user-select: none;
+    vertical-align: top;
+  }
+
+  .key::before {
+    content: "";
+    position: absolute;
+    inset: var(--depth) 0 0;
+    z-index: -1;
+    border: var(--stroke) solid var(--line);
+    border-radius: var(--radius-key);
+    background-color: var(--panel);
+  }
+
+  .key-face {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6em;
+    min-height: 3.25rem;
+    padding: 0.7em 1.35em;
+    border: var(--stroke) solid var(--line);
+    border-radius: var(--radius-key);
+    background-color: var(--key-bg);
+    color: var(--key-fg);
+    transform: translateY(calc(var(--lift) * -1));
+    transition: transform var(--dur-press) var(--ease-out);
+  }
+
+  .key-solid {
+    --key-bg: var(--accent);
+    --key-fg: var(--accent-fg);
+  }
+
+  .key-outline {
+    --key-bg: var(--bg);
+    --key-fg: var(--fg);
+  }
+
+  .key-sm .key-face {
+    min-height: 2.75rem;
+    padding: 0.5em 1em;
+    font-size: var(--text-small);
+  }
+
+  .key-lg .key-face {
+    min-height: 4rem;
+    padding: 0.8em 1.6em;
+    font-size: var(--text-lead);
+  }
+
+  @media (hover: hover) {
+    .key:hover {
+      --lift: calc(var(--depth) + 3px);
+    }
+  }
+
+  .key:active,
+  .key[aria-pressed="true"],
+  .key[data-state="done"] {
+    --lift: 0px;
+  }
+
+  .key:focus-visible {
+    border-radius: calc(var(--radius-key) + 2px);
+  }
+
+  .key:disabled,
+  .key[aria-disabled="true"] {
+    --lift: 0px;
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+
+  .key[aria-busy="true"] {
+    --lift: 0px;
+    cursor: progress;
+  }
+
+  .key-spinner {
+    width: 1em;
+    height: 1em;
+    border: 0.18em solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: spin 800ms linear infinite;
+  }
+
+  /* Tabs: a row of physical buttons where the chosen one stays pressed in. */
+  .tabs-list {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    padding: 0.5rem 0.5rem 0.75rem;
+    margin-inline: -0.5rem;
+    scrollbar-width: none;
+  }
+
+  .tabs-list .key {
+    flex-shrink: 0;
+  }
+
+  .tabs-list .key[aria-selected="true"] {
+    --lift: 0px;
+    --key-bg: var(--accent);
+    --key-fg: var(--accent-fg);
+  }
+
+  /* What someone says. The tail points at the speaker. */
+  .bubble {
+    position: relative;
+    display: inline-block;
+    max-width: 22rem;
+    padding: 0.7em 1.1em;
+    border: var(--stroke) solid var(--ink);
+    border-radius: 1.6em;
+    background-color: var(--cream);
+    color: var(--ink);
+    font-size: var(--text-lead);
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .bubble-tail {
+    position: absolute;
+    top: calc(100% - 1px);
+    width: 1.75rem;
+    height: 1.4rem;
+    fill: var(--cream);
+    stroke: var(--ink);
+    stroke-width: var(--stroke);
+    stroke-linejoin: round;
+    overflow: visible;
+  }
+
+  .bubble-tail[data-tail="left"] {
+    left: 1.75rem;
+  }
+
+  .bubble-tail[data-tail="right"] {
+    right: 1.75rem;
+    scale: -1 1;
+  }
+
+  /* The copyable prompt. */
+  .prompt {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    overflow: clip;
+  }
+
+  .prompt-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--space-stack) / 2) var(--space-stack);
+    padding: var(--space-stack) var(--space-stack) var(--space-stack) 1.5rem;
+    border-bottom: var(--stroke) solid var(--line);
+    font-weight: 700;
+  }
+
+  .prompt-text {
+    max-height: var(--prompt-h, 26rem);
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 1.5rem;
+    font-size: var(--text-small);
+    line-height: 1.65;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    scrollbar-color: var(--line) transparent;
+  }
+
+  .prompt-text:focus-visible {
+    outline-offset: -6px;
+  }
+
+  /* Questions. Native details, so they work without scripts and in page search. */
+  .disclosure {
+    border-top: var(--stroke) solid var(--line);
+  }
+
+  .disclosure:last-of-type {
+    border-bottom: var(--stroke) solid var(--line);
+  }
+
+  .disclosure > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-block: 1.25rem;
+    list-style: none;
+  }
+
+  .disclosure > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .disclosure-mark {
+    width: 2.5rem;
+    height: 2.5rem;
+    transition: rotate var(--dur-move) var(--ease-out);
+  }
+
+  .disclosure[open] .disclosure-mark {
+    rotate: 45deg;
+  }
+
+  @media (hover: hover) {
+    .disclosure > summary:hover .disclosure-mark circle {
+      fill: var(--accent);
+    }
+
+    .disclosure > summary:hover .disclosure-mark path {
+      stroke: var(--accent-fg);
+    }
+  }
+
+  .disclosure-body {
+    padding-bottom: 1.75rem;
+  }
+
+  .skip-link {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 600;
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-key);
+    background-color: var(--ink);
+    color: var(--cream);
+    font-weight: 700;
+    transform: translateY(-200%);
+  }
+
+  .skip-link:focus {
+    transform: none;
+  }
+}
+
+/* ---------- Motion ---------- */
+
+/* One arrival for toys: stickers, bubbles, a found bug. Set --i to stagger. */
+@utility pop-in {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pop-in var(--dur-toy) var(--ease-boing) backwards;
+    animation-delay: calc(var(--i, 0) * 60ms);
+  }
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6) rotate(-8deg);
+  }
+}
+
+@keyframes ears-up {
+  from {
+    transform: translateY(100%);
+  }
+  70% {
+    transform: translateY(-6%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes focus-sharp {
+  0%,
+  74% {
+    opacity: 0;
+  }
+  90%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes focus-blur {
+  0%,
+  74% {
+    opacity: 1;
+  }
+  90%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes focus-lens {
+  0% {
+    transform: translateX(0);
+  }
+  80% {
+    opacity: 1;
+    transform: translateX(calc(100cqw - var(--lens)));
+  }
+  94%,
+  100% {
+    opacity: 0;
+    transform: translateX(calc(100cqw - var(--lens)));
+  }
+}
+
+@keyframes focus-lens-text {
+  0% {
+    transform: translate(0, -50%);
+  }
+  80%,
+  100% {
+    transform: translate(calc(var(--lens) - 100cqw), -50%);
+  }
+}
+
+@keyframes spin {
+  to {
+    rotate: 1turn;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+
+  .keep-motion {
+    animation-duration: 1.6s !important;
+    animation-iteration-count: infinite !important;
+  }
+}
+
+/* With scripting off every tab panel shows, one after another. */
+@media (scripting: none) {
+  [role="tabpanel"][hidden] {
+    display: block;
+  }
+
+  .needs-js {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .key-face,
+  .slab,
+  .panel {
+    border-color: CanvasText;
+  }
+}

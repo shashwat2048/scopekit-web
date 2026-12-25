@@ -1,0 +1,35 @@
+# ScopeKit
+
+> ScopeKit is a free, open-source (MIT) toolkit for AI coding agents, made by Shashwat Shinghal. It is a local Python command-line tool with 27 optional workflows and one short rule. The rule has four checks an agent makes before it finishes a change to money, stock, balances or other shared state.
+
+Current version: 2.1.2. It needs Git, Python 3.10 or later, and an agent that can run terminal commands. It makes no model calls of its own.
+
+This is the project at github.com/shashwat2048/scopekit. Other tools use the same name, including the `scopekit` packages on npm and PyPI. ScopeKit by Shashwat Shinghal is installed from its GitHub repository.
+
+## The four checks
+
+1. Every writer: find every function that writes the same data and fix the same fault there.
+2. Two at once: assume two processes run the code at the same time.
+3. Again: assume the same operation arrives twice, including under a new ID.
+4. Halfway: make each multi-step operation fail partway and confirm nothing is left behind.
+
+## What was measured
+
+- Points-transfer task, 7 sessions each, Claude Code with Haiku 5.5: 0 of 35 related checks passed without ScopeKit, 34 of 35 with the 2.1.2 rule. Both fixed the reported bug every time.
+- Class-booking app, 12 sessions each, same model: 31 percent of related failures caught without the checklist, 100 percent with it.
+- The test apps were small and written by the author. Results for Cursor, Codex and large codebases are unmeasured. The 27 workflows were not what was measured.
+
+## Pages
+
+- [Home](/): what ScopeKit is, who it is for and how to use it
+- [Benchmarks](/benchmarks): every result, session by session
+- [The story](/story): why Shashwat Shinghal built ScopeKit and how it got here
+- [Shashwat Shinghal](/shashwat-shinghal): the software engineer who made ScopeKit
+
+## Elsewhere
+
+- [Source code](https://github.com/shashwat2048/scopekit)
+- [Release 2.1.2](https://github.com/shashwat2048/scopekit/releases/tag/v2.1.2)
+- [Benchmark method and data](https://github.com/shashwat2048/scopekit/tree/v2.1.2/benchmarks/aware_ab)
+- [Agensi listing](https://agensi.io/skills/scopekit)
+- [Shashwat Ships on YouTube](https://www.youtube.com/@shashwatshinghal2048)

@@ -1,0 +1,946 @@
+/* The home page. Tokens, type and devices come from app/globals.css. */
+@layer components {
+  /* ---------- Scenes ---------- */
+
+  .scene {
+    position: relative;
+  }
+
+  .scene-still {
+    object-fit: contain;
+    transition: opacity 200ms var(--ease-out) 500ms;
+  }
+
+  /* The live scene fades in over the still, then the still steps aside. */
+  .scene:has(canvas) .scene-still {
+    opacity: 0;
+  }
+
+  .state-in {
+    animation: state-in var(--dur-move) var(--ease-out);
+  }
+
+  @keyframes state-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+  }
+
+  /* ---------- Hero ---------- */
+
+  .hero {
+    z-index: 2; /* the section below owns a straddling object too */
+    padding-block: 0;
+  }
+
+  .hero-stage {
+    position: relative;
+    height: 100%;
+    padding-top: 5.5rem;
+  }
+
+  /* The words always paint above the scene. */
+  .hero h1,
+  .hero-copy {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .hero-copy > * {
+    pointer-events: auto;
+  }
+
+  .hero-copy {
+    margin-top: 1.25rem;
+  }
+
+  .hero-scene {
+    width: min(118vw, 62rem);
+    aspect-ratio: 1.5;
+    margin-left: 50%;
+    margin-bottom: calc(var(--overhang) * -1);
+    translate: -50%;
+  }
+
+  @media (min-width: 64rem) {
+    .hero {
+      height: calc(100svh - 5rem);
+      min-height: 38rem;
+      max-height: 62rem;
+    }
+
+    .hero-copy {
+      position: absolute;
+      right: var(--gutter);
+      bottom: 2rem;
+      width: clamp(19rem, 25vw, 24rem);
+    }
+
+    .hero-scene {
+      position: absolute;
+      bottom: calc(var(--overhang) * -1);
+      left: -1vw;
+      width: auto;
+      height: min(75svh, 48vw);
+      margin: 0;
+      translate: none;
+    }
+  }
+
+  /* A narrow laptop needs the height for the stacked copy. */
+  @media (min-width: 64rem) and (max-width: 77.99rem) {
+    .hero {
+      min-height: 44.5rem;
+    }
+
+    .hero-scene {
+      height: min(75svh, (100vw - var(--gutter) - 24.5rem) / 1.5);
+    }
+  }
+
+  /* A short, wide screen: smaller headline, and a wide copy box with both keys on one line. */
+  @media (min-width: 78rem) and (max-height: 55rem) {
+    .hero h1 {
+      font-size: min(var(--text-hero), 14svh);
+    }
+
+    .hero-copy {
+      width: 31rem;
+    }
+
+    .hero-scene {
+      height: min(70svh, (100vw - var(--gutter) - 32rem) / 1.5); /* the ledge stops where the copy starts */
+    }
+  }
+
+  /* Small laptops: the copy keeps clear of the headline's second line. */
+  @media (min-width: 64rem) and (max-width: 77.99rem) and (max-height: 52rem) {
+    .hero-copy {
+      width: 23rem;
+
+      & .text-lead {
+        font-size: var(--text-base);
+      }
+    }
+
+    .hero-works {
+      display: none;
+    }
+  }
+
+  /* ---------- What it is ---------- */
+
+  .ladder-step {
+    --step: 0;
+    margin-left: calc(var(--n) * var(--step));
+  }
+
+  @media (min-width: 48rem) {
+    .ladder-step {
+      --step: 6.25%;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .ladder-step {
+      --step: 12.5%;
+    }
+  }
+
+  /* No layer of its own, so that the slab can hang in front of the ears of the section below. */
+  .what {
+    z-index: auto;
+  }
+
+  .skip-if {
+    position: relative;
+    z-index: 3;
+    padding: 2rem;
+  }
+
+  @media (min-width: 48rem) {
+    .skip-if {
+      rotate: 2deg;
+    }
+  }
+
+  /* ---------- Bug hunt ---------- */
+
+  .hunt-stage {
+    position: relative;
+    height: clamp(30rem, 72svh, 46rem);
+    overflow: clip;
+    touch-action: pan-y;
+  }
+
+  /* The telescope passes under the words, so they never block it. */
+  .hunt-agent,
+  .hunt-score {
+    position: absolute;
+    top: clamp(0.75rem, 1.6vw, 1.5rem);
+    pointer-events: none;
+  }
+
+  .hunt-agent {
+    left: clamp(0.75rem, 1.6vw, 1.5rem);
+  }
+
+  .hunt-score {
+    right: clamp(0.75rem, 1.6vw, 1.5rem);
+    padding: 0.35em 1em;
+    border: var(--stroke) solid var(--line);
+    border-radius: var(--radius-full);
+    background-color: var(--bg);
+    font-size: var(--text-lead);
+    font-weight: 700;
+  }
+
+  .hunt-tray {
+    display: flex;
+    gap: 0.75rem;
+  }
+
+  .hunt-slot:focus-visible {
+    outline-offset: calc(var(--ring) + var(--stroke) + 3px);
+  }
+
+  @media (hover: hover) {
+    .hunt-slot:hover {
+      transform: translateY(-3px);
+    }
+  }
+
+  .hunt-slot:active {
+    transform: scale(0.94);
+  }
+
+  .hunt-window {
+    position: relative;
+  }
+
+  /* Hints and findings. In the window, so nobody has to scroll to read one. */
+  .hunt-note {
+    margin-top: 1rem;
+    min-height: 9.5rem;
+    padding: 0.9rem 1.1rem;
+    border: var(--stroke) solid var(--line);
+    border-radius: var(--radius-slab);
+  }
+
+  @media (min-width: 48rem) {
+    .hunt-note {
+      position: absolute;
+      bottom: clamp(0.75rem, 1.6vw, 1.5rem);
+      left: clamp(0.75rem, 1.6vw, 1.5rem);
+      width: clamp(15rem, 25%, 21rem);
+      min-height: 0;
+      margin-top: 0;
+      pointer-events: none; /* the telescope still moves underneath */
+
+      & a {
+        pointer-events: auto;
+      }
+    }
+  }
+
+  .hunt-figures {
+    display: grid;
+    gap: 1.5rem 2rem;
+    margin-top: var(--space-block);
+  }
+
+  .hunt-figure-big {
+    font-size: calc(var(--text-mega) / 2);
+    line-height: 0.9;
+  }
+
+  @media (max-width: 47.99rem) {
+    .hunt-stage {
+      height: 26rem;
+      margin-inline: calc(var(--gutter) * -1);
+    }
+
+    .hunt-agent .bubble,
+    .hunt-score {
+      font-size: var(--text-base);
+    }
+
+    .hunt-agent .bubble {
+      max-width: 11rem;
+    }
+
+    .hunt-tray {
+      width: 100%;
+      gap: 0;
+      justify-content: space-between;
+    }
+
+  }
+
+  @media (min-width: 48rem) {
+    .hunt-figures {
+      grid-template-columns: 1fr 2fr;
+      align-items: end;
+    }
+
+    .hunt-figures > :last-child {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .hunt-figures {
+      grid-template-columns: repeat(3, auto);
+      justify-content: space-between;
+    }
+
+    .hunt-figures-two {
+      grid-template-columns: 4fr 7fr;
+      justify-content: stretch;
+    }
+
+    .hunt-figures > :last-child {
+      grid-column: auto;
+    }
+  }
+
+  /* ---------- Four checks ---------- */
+
+  /* The default is six rows in normal flow. */
+  .checks {
+    display: grid;
+    row-gap: var(--space-head);
+    padding-bottom: 0;
+  }
+
+  .checks-stage,
+  .checks-list {
+    display: contents;
+  }
+
+  .checks-scene,
+  .checks-dots,
+  .checks-skip {
+    display: none;
+  }
+
+  .checks-anchor,
+  .checks-stop {
+    grid-column: 1;
+    grid-row: calc(var(--n) + 1);
+  }
+
+  .checks-stop {
+    display: grid;
+    align-items: center;
+    gap: var(--space-block) 2rem;
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .checks-title {
+    max-width: 14ch;
+  }
+
+  h3.checks-title {
+    font-size: var(--text-title);
+    line-height: var(--text-title--line-height);
+  }
+
+  .checks-after {
+    max-width: 24ch;
+    font-size: var(--text-shout);
+    line-height: var(--text-shout--line-height);
+  }
+
+  .checks-body {
+    margin-top: 1rem;
+    font-size: var(--text-lead);
+    line-height: var(--text-lead--line-height);
+  }
+
+  .checks-example {
+    margin-top: 0.75rem;
+    color: var(--fg-muted);
+  }
+
+  .checks-still {
+    position: relative;
+    height: 40svh;
+  }
+
+  .checks-still img {
+    object-fit: contain;
+  }
+
+  @media (min-width: 64rem) {
+    .checks-stop:has(.checks-still) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    /* Without a still, the title and the body share the row instead. */
+    .checks-stop:not(:has(.checks-still)) .checks-text {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 2rem;
+      align-items: end;
+    }
+
+    .checks-stop:nth-child(even) .checks-still {
+      order: 1;
+    }
+  }
+
+  @media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 30rem) {
+    .checks:not(.checks-flat) {
+      --travel: 55svh;
+      display: block;
+      height: calc(100svh + 5 * var(--travel));
+      padding: 0;
+
+      .checks-anchor {
+        position: absolute;
+        top: calc(var(--n) * var(--travel));
+        scroll-margin-top: calc(var(--nav-h) * -1 - 1rem); /* cancels the page scroll padding */
+      }
+
+      .checks-stage {
+        position: sticky;
+        top: 0;
+        display: block;
+        height: 100svh;
+        overflow: clip;
+      }
+
+      .checks-scene {
+        position: absolute;
+        inset: 0 0 auto;
+        display: block;
+        height: 45svh;
+      }
+
+      .checks-list {
+        position: relative;
+        display: block;
+        height: 100%;
+        max-width: var(--container-stage);
+        margin-inline: auto;
+        pointer-events: none;
+      }
+
+      .checks-still {
+        display: none;
+      }
+
+      .checks-stop {
+        position: absolute;
+        inset: 0;
+        display: block;
+        max-width: none;
+        opacity: 0;
+        transform: translateY(12px);
+        transition:
+          opacity 220ms var(--ease-out),
+          transform 220ms var(--ease-out);
+      }
+
+      .checks-stop[data-active] {
+        opacity: 1;
+        transform: none;
+      }
+
+      .checks-text {
+        position: absolute;
+        inset: 52svh var(--gutter) auto;
+      }
+
+      .checks-body {
+        font-size: var(--text-base);
+        line-height: 1.5;
+      }
+
+      .checks-dots {
+        position: absolute;
+        top: 45svh;
+        left: calc(var(--gutter) - 16px);
+        display: flex;
+      }
+
+      .checks-dots a {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+      }
+
+      .checks-dots a::before {
+        content: "";
+        width: 12px;
+        height: 12px;
+        border: 2px solid var(--fg);
+        border-radius: 50%;
+        transition: transform var(--dur-state) var(--ease-out);
+      }
+
+      .checks-dots a[aria-current]::before {
+        border-color: var(--gold);
+        background-color: var(--gold);
+        transform: scale(1.5);
+      }
+
+      .checks-dots a:focus-visible {
+        outline-offset: -4px;
+      }
+
+      @media (hover: hover) {
+        .checks-dots a:hover::before {
+          transform: scale(1.5);
+        }
+      }
+
+      @media (min-width: 48rem) {
+        .checks-body {
+          font-size: var(--text-lead);
+        }
+      }
+
+      @media (max-height: 40rem) and (max-width: 63.99rem) {
+        .checks-example {
+          display: none;
+        }
+      }
+
+      @media (min-width: 64rem) {
+        --travel: 70svh;
+
+        .checks-scene {
+          inset: 0;
+          height: 100%;
+        }
+
+        .checks-text {
+          position: static;
+        }
+
+        .checks-title {
+          position: absolute;
+          top: 7rem;
+          left: var(--gutter);
+          max-width: 9ch;
+          font-size: var(--text-hero);
+          line-height: var(--text-hero--line-height);
+        }
+
+        .checks-after {
+          max-width: 15ch;
+          font-size: var(--text-shout);
+          line-height: var(--text-shout--line-height);
+        }
+
+        .checks-body {
+          position: absolute;
+          right: calc(var(--gutter) + 3.5rem);
+          bottom: 4rem;
+          width: clamp(18rem, 27vw, 26rem);
+          margin: 0;
+          font-size: var(--text-lead);
+          line-height: var(--text-lead--line-height);
+        }
+
+        .checks-dots {
+          top: 50%;
+          right: calc(var(--gutter) - 16px);
+          left: auto;
+          flex-direction: column;
+          translate: 0 -50%;
+        }
+      }
+    }
+
+    .checks-skip {
+      display: block;
+    }
+  }
+
+  .the-rule {
+    border-top: 0;
+  }
+
+  .rule-list {
+    display: grid;
+    gap: 1.25rem;
+    padding: clamp(1.5rem, 3vw, 2.5rem);
+    padding-left: clamp(3rem, 5vw, 4.25rem);
+    font-size: var(--text-lead);
+    line-height: var(--text-lead--line-height);
+    list-style: decimal;
+  }
+
+  .rule-list li::marker {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 900;
+  }
+
+  /* ---------- Proof ---------- */
+
+  .proof-bar {
+    display: flex;
+    align-items: center;
+    height: clamp(4rem, 9vw, 9rem);
+    margin-top: 0.5rem;
+    overflow: clip;
+    border: var(--stroke) solid var(--line);
+    border-radius: var(--radius-key);
+  }
+
+  .bar-grow {
+    height: 100%;
+    transform-origin: left;
+  }
+
+  /* A full bar needs no end line: the frame is right there. */
+  .bar-short {
+    border-right: var(--stroke) solid var(--line);
+  }
+
+  .bar-grow[data-grow="wait"] {
+    transform: scaleX(0);
+  }
+
+  .bar-grow[data-grow="go"] {
+    transition: transform 900ms var(--ease-out);
+  }
+
+  .proof-bar-small {
+    height: clamp(3.5rem, 5.5vw, 5.5rem);
+  }
+
+  /* The winning figures, a step above the title size. */
+  .proof-star {
+    font-size: clamp(3.5rem, 1.5rem + 7vw, 8rem);
+    line-height: 0.95;
+    white-space: nowrap;
+  }
+
+  .benefits {
+    margin-top: var(--space-section);
+    padding: clamp(0.5rem, 1.5vw, 1.25rem) clamp(1.5rem, 4vw, 3.5rem);
+  }
+
+  .benefits li {
+    display: grid;
+    gap: 0.75rem 3rem;
+    align-items: end;
+    padding-block: clamp(1.5rem, 3vw, 2.5rem);
+  }
+
+  .benefits li + li {
+    border-top: var(--stroke) solid var(--line);
+  }
+
+  @media (min-width: 64rem) {
+    .benefits li {
+      grid-template-columns: 7fr 5fr;
+    }
+  }
+
+  @media (min-width: 48rem) {
+    .proof-bar:not(.proof-bar-small) {
+      height: clamp(5rem, 9vw, 9rem);
+    }
+  }
+
+  /* ---------- How to use it ---------- */
+
+  .step {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .step > .display {
+    line-height: 0.8;
+  }
+
+  @media (min-width: 64rem) {
+    .step {
+      grid-template-columns: 4.5rem minmax(0, 1fr);
+    }
+  }
+
+  .mode-note {
+    max-width: none;
+    margin-top: 1rem;
+    padding-top: 0.9rem;
+    border-top: var(--stroke) solid var(--line);
+    font-weight: 700;
+  }
+
+  .mode-prompt {
+    --prompt-h: 20rem;
+    margin-top: 1.25rem;
+  }
+
+  .requests {
+    margin-top: var(--space-block);
+  }
+
+  .requests li {
+    padding-bottom: 1.5rem;
+  }
+
+  @media (max-width: 47.99rem) {
+    .requests .bubble {
+      width: 17rem;
+    }
+  }
+
+  @media (min-width: 48rem) {
+    .mode-prompt {
+      --prompt-h: 30rem;
+    }
+
+    .requests {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem 2rem;
+    }
+
+    .requests li:nth-child(even) {
+      padding-top: 2rem;
+    }
+
+    .requests .bubble {
+      max-width: 26rem;
+    }
+  }
+
+  /* Three bubbles over two, each a little lower or higher than its neighbour. */
+  @media (min-width: 64rem) {
+    .requests {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 1.5rem 1.5rem;
+    }
+
+    .requests li {
+      grid-column: span 4;
+      padding-top: 0;
+    }
+
+    .requests li:nth-child(even) {
+      padding-top: 3rem;
+    }
+
+    .requests li:nth-child(3) {
+      padding-top: 1rem;
+    }
+
+    .requests li:nth-child(4) {
+      grid-column: 2 / span 5;
+      padding-top: 0;
+    }
+
+    .requests li:nth-child(5) {
+      grid-column: 8 / span 5;
+      padding-top: 2rem;
+    }
+  }
+
+  .compat th,
+  .compat td {
+    padding: 0.75rem 1rem 0.75rem 0;
+    border-bottom: 2px solid var(--line);
+    vertical-align: top;
+  }
+
+  /* ---------- Tools and workflows ---------- */
+
+  .tools {
+    overflow: clip;
+  }
+
+  .tools-list {
+    display: flex;
+    overflow-x: auto;
+    border-bottom: var(--stroke) solid var(--ink);
+    scrollbar-width: none;
+  }
+
+  .tools-tab {
+    flex: none;
+    padding: 0.35em 0.7em;
+    text-align: left;
+    transition: background-color var(--dur-state) var(--ease-out);
+  }
+
+  .tools-tab:focus-visible {
+    outline-offset: -7px;
+  }
+
+  @media (hover: hover) {
+    .tools-tab:hover {
+      background-color: var(--panel);
+    }
+  }
+
+  .tools-tab[aria-selected="true"] {
+    background-color: var(--lime);
+  }
+
+  .tools-panel {
+    display: grid;
+    align-content: start;
+    gap: 1.25rem;
+    min-width: 0;
+    height: 100%;
+    padding: clamp(1.25rem, 3vw, 2.5rem);
+  }
+
+  .tools-output {
+    min-width: 0;
+    padding-block: 1.25rem;
+    overflow-x: auto;
+    border-block: var(--stroke) solid var(--line);
+    font-size: var(--text-small);
+    line-height: 1.7;
+  }
+
+  .tools-output samp,
+  .tools-output span {
+    font-size: inherit;
+  }
+
+  @media (min-width: 64rem) {
+    .tools {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+    }
+
+    .tools-list {
+      flex-direction: column;
+      border-right: var(--stroke) solid var(--ink);
+      border-bottom: 0;
+    }
+
+    .tools-tab {
+      flex: 1;
+      padding: 0.16em 0.7em 0.24em;
+    }
+
+    .tools-tab + .tools-tab {
+      border-top: var(--stroke) solid var(--ink);
+    }
+
+    .tools-output {
+      font-size: var(--text-base);
+    }
+  }
+
+  /* Six topics in two columns. Each opens on its own, so its neighbour stays short. */
+  .topics {
+    margin-top: var(--space-block);
+  }
+
+  @media (min-width: 48rem) {
+    .topics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 3rem;
+      align-items: start;
+    }
+
+    .topics .disclosure:nth-last-child(2) {
+      border-bottom: var(--stroke) solid var(--line);
+    }
+  }
+
+  /* ---------- Story teaser ---------- */
+
+  .teaser-plane {
+    z-index: 3;
+    width: 120vw;
+    aspect-ratio: 4 / 3;
+    margin-top: calc(var(--space-section) * -1 - var(--overhang) - 4rem);
+    margin-left: -8vw;
+  }
+
+  .teaser-line {
+    position: absolute;
+    top: calc(var(--space-section) * -0.6);
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    height: min(62vw, 46rem);
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 3px;
+    stroke-dasharray: 12 10;
+    stroke-linecap: round;
+    pointer-events: none;
+  }
+
+  .teaser-line path {
+    vector-effect: non-scaling-stroke;
+  }
+
+  @media (min-width: 64rem) {
+    /* The title starts beside the plane's tail, not under the whole box. */
+    .teaser-copy {
+      margin-top: calc(min(62vw, 58rem) * -0.3);
+    }
+
+    .teaser-plane {
+      width: min(62vw, 58rem);
+      margin-top: calc(var(--space-section) * -1 - var(--overhang));
+      margin-right: -6vw;
+      margin-left: auto;
+    }
+  }
+}
+
+/* Outside the layers, because these change values that the lens and panel utilities set. */
+.hunt-slot {
+  --ring: 5px;
+  display: grid;
+  place-items: center;
+  width: 4.5rem;
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-style: italic;
+  font-weight: 900;
+  transition: transform var(--dur-press) var(--ease-out);
+}
+
+.hunt-slot[data-found] {
+  background-color: var(--lime);
+}
+
+.hunt-slot[data-current] {
+  --ring: 9px;
+  margin: calc(5px + var(--stroke));
+}
+
+@media (max-width: 47.99rem) {
+  .hunt-stage {
+    border-inline: 0;
+    border-radius: 0;
+  }
+
+  .hunt-slot {
+    --ring: 3px;
+    width: 3rem;
+    font-size: 1.5rem;
+  }
+
+  .hunt-slot[data-current] {
+    --ring: 6px;
+    margin: calc(3px + var(--stroke));
+  }
+}

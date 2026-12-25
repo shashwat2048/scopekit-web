@@ -1,0 +1,393 @@
+/* ---------- Header ---------- */
+
+.header {
+  padding-top: calc(var(--nav-h) + 2rem);
+  padding-bottom: 0;
+}
+
+/* --plane is the drawn size. The box is taller, so an ear or a wing never meets its edge, and
+   narrow enough that the extra height becomes headroom instead of a larger plane. */
+.flight {
+  --plane: min(85vw, 34rem);
+  position: relative;
+  width: calc(var(--plane) * 1.06);
+  height: calc(var(--plane) * 1.3);
+  margin: 0 auto calc(var(--overhang) * -1 - var(--plane) * 0.15);
+}
+
+.still {
+  object-fit: contain;
+  transition: opacity 250ms var(--ease-out);
+}
+
+.flight:has(canvas) .still {
+  opacity: 0;
+}
+
+@media (min-width: 64rem) {
+  .header {
+    height: calc(100svh - 4rem);
+    min-height: 40rem;
+    max-height: 68rem;
+  }
+
+  .flight {
+    --plane: min(74svh, 56rem, 58vw);
+    position: absolute;
+    right: calc(30% - var(--plane) * 0.53);
+    bottom: calc(var(--overhang) * -1 - var(--plane) * 0.15);
+    margin: 0;
+  }
+
+  .title {
+    position: absolute;
+    bottom: 3rem;
+  }
+}
+
+/* How far through the story you are. Orange on a cream track with an ink rule, so it shows on every ground. */
+.progress {
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .progress {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 510; /* over the nav, under the skip link */
+      display: block;
+      height: 8px;
+      border-bottom: 2px solid var(--ink);
+      background-color: var(--cream);
+      pointer-events: none;
+    }
+
+    .progress::before {
+      content: "";
+      display: block;
+      height: 100%;
+      background-color: var(--orange-deep);
+      transform-origin: left;
+      animation: story-progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+
+@keyframes story-progress {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* ---------- Reading ---------- */
+
+.prose {
+  max-width: 38rem;
+  font-size: var(--text-lead);
+  line-height: 1.6;
+}
+
+.prose > * + * {
+  margin-top: 1.1em;
+}
+
+.prose p {
+  max-width: none;
+}
+
+.prose ul {
+  list-style: disc;
+  padding-left: 1.2em;
+}
+
+.prose li + li {
+  margin-top: 0.5em;
+}
+
+.pull strong,
+.plain strong {
+  font-weight: inherit;
+}
+
+.chapter + .chapter {
+  margin-top: var(--space-section);
+}
+
+@media (min-width: 64rem) {
+  /* The largest size at which "breakthrough" still fits its five columns. */
+  .stick {
+    position: sticky;
+    top: 7rem;
+    font-size: min(5vw, 4rem);
+  }
+}
+
+/* The four considerations. */
+.checks {
+  counter-reset: check;
+}
+
+.checks li {
+  position: relative;
+  padding-left: 1.6em;
+  font-size: var(--text-shout);
+  line-height: 1.22;
+  counter-increment: check;
+}
+
+.checks li + li {
+  margin-top: 0.9em;
+}
+
+.checks li::before {
+  content: counter(check);
+  position: absolute;
+  left: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 900;
+  font-variation-settings: "SOFT" 100;
+}
+
+/* ---------- Tables ---------- */
+
+.loud,
+.even {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.loud th,
+.even th {
+  text-align: left;
+}
+
+.loud thead th,
+.even thead th {
+  padding-bottom: 1rem;
+  vertical-align: bottom;
+}
+
+.loud tbody tr,
+.even tbody tr {
+  border-top: var(--stroke) solid var(--line);
+}
+
+.loud tbody tr:last-child {
+  border-bottom: var(--stroke) solid var(--line);
+}
+
+.loud td {
+  width: 1%;
+  padding: 0.12em 0.35em 0.2em 0;
+  font-size: calc(var(--text-mega) / 2);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.loud tbody th {
+  padding-block: 1rem;
+  font-size: var(--text-heading);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.loud .quiet td {
+  padding-block: 1rem;
+  font-size: var(--text-shout);
+}
+
+.loud .quiet th {
+  font-size: var(--text-lead);
+  font-weight: 450;
+}
+
+.even tbody th {
+  padding-block: 1rem;
+  font-weight: 450;
+  text-wrap: balance;
+}
+
+.even thead th + th,
+.even_figure {
+  padding-left: 1rem;
+  text-align: right;
+}
+
+.even_figure {
+  font-size: var(--text-heading);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* The figures the story itself sets in bold. */
+.even .win {
+  font-size: var(--text-shout);
+}
+
+.even .quiet td {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-style: normal;
+  font-weight: 450;
+  letter-spacing: normal;
+}
+
+@media (min-width: 48rem) {
+  .even .win {
+    font-size: var(--text-title);
+  }
+
+  .even tbody th {
+    font-size: var(--text-lead);
+  }
+
+  .even .quiet :is(th, td) {
+    font-size: var(--text-base);
+  }
+}
+
+/* ---------- Timeline ---------- */
+
+.route {
+  position: relative;
+  margin-top: var(--space-head);
+}
+
+.path,
+.bend {
+  overflow: visible;
+  fill: none;
+  stroke: var(--line);
+  stroke-width: var(--stroke);
+  stroke-linecap: round;
+}
+
+.path path,
+.bend path {
+  vector-effect: non-scaling-stroke;
+}
+
+.path {
+  display: none;
+}
+
+.entries li {
+  position: relative;
+  padding: 0 0 2.75rem 4rem;
+}
+
+.entries li::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0.625rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: var(--stroke) solid var(--ink);
+  border-radius: 50%;
+  background-color: var(--cream);
+}
+
+.bend {
+  position: absolute;
+  top: 0.625rem;
+  left: 0;
+  width: 2.5rem;
+  height: 100%;
+}
+
+.entries li:nth-child(even) .bend {
+  scale: -1 1;
+}
+
+.plane {
+  display: block;
+  position: relative;
+  width: 5.5rem;
+  margin-left: -0.5rem;
+  fill: var(--cream);
+  stroke: var(--ink);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+@media (min-width: 64rem) {
+  .route {
+    --wave: 10rem;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-rows: auto var(--wave) auto;
+  }
+
+  .entries {
+    display: contents;
+  }
+
+  .path {
+    display: block;
+    grid-area: 2 / 1 / 3 / -1;
+    width: 100%;
+    height: 100%;
+  }
+
+  .plane {
+    grid-area: 2 / 6;
+    align-self: center;
+    justify-self: end;
+    margin: -2rem 0 0;
+  }
+
+  .entries li {
+    padding: 0 2rem 0 0;
+  }
+
+  .entries li:nth-child(odd) {
+    grid-row: 1;
+    align-self: end;
+  }
+
+  .entries li:nth-child(even) {
+    grid-row: 3;
+  }
+
+  .entries li:nth-child(1) {
+    grid-column: 1 / span 2;
+  }
+
+  .entries li:nth-child(2) {
+    grid-column: 2 / span 2;
+  }
+
+  .entries li:nth-child(3) {
+    grid-column: 3 / span 2;
+  }
+
+  .entries li:nth-child(4) {
+    grid-column: 4 / span 2;
+  }
+
+  .entries li:nth-child(5) {
+    grid-column: 5 / span 2;
+  }
+
+  /* The line passes a quarter of the way into the wave, on the entry's side. */
+  .entries li::before {
+    left: -0.625rem;
+  }
+
+  .entries li:nth-child(odd)::before {
+    top: calc(100% + var(--wave) / 4 - 0.625rem);
+  }
+
+  .entries li:nth-child(even)::before {
+    top: calc(var(--wave) / -4 - 0.625rem);
+  }
+
+  .bend {
+    display: none;
+  }
+}

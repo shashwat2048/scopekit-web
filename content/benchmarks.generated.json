@@ -1,0 +1,3930 @@
+{
+ "summary": {
+  "sessions": 163,
+  "complete": 163,
+  "requestedFixed": 163,
+  "ranScopeKitCommand": 0,
+  "estimatedCostUsd": 9.75
+ },
+ "comparisons": [
+  {
+   "id": "r1",
+   "withoutArm": "stock",
+   "withArm": "aware",
+   "sessionsPerArm": 18,
+   "withoutPercent": 65,
+   "withPercent": 62,
+   "points": -3,
+   "p": 0.737,
+   "costChangePercent": 10,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.014673,
+     "seconds": 70.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 5,
+     "costUsd": 0.016346,
+     "seconds": 66.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.019373,
+     "seconds": 82.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013328,
+     "seconds": 59.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.016259,
+     "seconds": 68.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013852,
+     "seconds": 56.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.017778,
+     "seconds": 84.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.0097,
+     "seconds": 43.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.021001,
+     "seconds": 164.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.017171,
+     "seconds": 75.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018378,
+     "seconds": 82.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.019605,
+     "seconds": 140.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.015778,
+     "seconds": 83.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018954,
+     "seconds": 81.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.026912,
+     "seconds": 111.5
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.009893,
+     "seconds": 45.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006472,
+     "seconds": 26.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005302,
+     "seconds": 20.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.008259,
+     "seconds": 37.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.004937,
+     "seconds": 18.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006339,
+     "seconds": 39.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007082,
+     "seconds": 26.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007601,
+     "seconds": 33.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006047,
+     "seconds": 25.9
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.316253,
+     "seconds": 56.7
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.332548,
+     "seconds": 65.8
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.319599,
+     "seconds": 59.3
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.305277,
+     "seconds": 54.3
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.321037,
+     "seconds": 55.8
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.303616,
+     "seconds": 57.3
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.229257,
+     "seconds": 41.1
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.352362,
+     "seconds": 78.3
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.187246,
+     "seconds": 34.3
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.191503,
+     "seconds": 34.3
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.304593,
+     "seconds": 57.9
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.324258,
+     "seconds": 56.8
+    }
+   ]
+  },
+  {
+   "id": "r1-haiku",
+   "withoutArm": "stock",
+   "withArm": "aware",
+   "sessionsPerArm": 12,
+   "withoutPercent": 55,
+   "withPercent": 50,
+   "points": -5,
+   "p": 0.736,
+   "costChangePercent": 1,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.014673,
+     "seconds": 70.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 5,
+     "costUsd": 0.016346,
+     "seconds": 66.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.019373,
+     "seconds": 82.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013328,
+     "seconds": 59.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.016259,
+     "seconds": 68.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013852,
+     "seconds": 56.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.017778,
+     "seconds": 84.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.0097,
+     "seconds": 43.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.021001,
+     "seconds": 164.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.017171,
+     "seconds": 75.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018378,
+     "seconds": 82.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.019605,
+     "seconds": 140.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.015778,
+     "seconds": 83.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018954,
+     "seconds": 81.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.026912,
+     "seconds": 111.5
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.009893,
+     "seconds": 45.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006472,
+     "seconds": 26.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005302,
+     "seconds": 20.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.008259,
+     "seconds": 37.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.004937,
+     "seconds": 18.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006339,
+     "seconds": 39.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007082,
+     "seconds": 26.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007601,
+     "seconds": 33.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006047,
+     "seconds": 25.9
+    }
+   ]
+  },
+  {
+   "id": "r1-opus",
+   "withoutArm": "stock",
+   "withArm": "aware",
+   "sessionsPerArm": 6,
+   "withoutPercent": 75,
+   "withPercent": 75,
+   "points": 0,
+   "p": 1,
+   "costChangePercent": 18,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.316253,
+     "seconds": 56.7
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.332548,
+     "seconds": 65.8
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.319599,
+     "seconds": 59.3
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.305277,
+     "seconds": 54.3
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.321037,
+     "seconds": 55.8
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.303616,
+     "seconds": 57.3
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.229257,
+     "seconds": 41.1
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.352362,
+     "seconds": 78.3
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.187246,
+     "seconds": 34.3
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.191503,
+     "seconds": 34.3
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.304593,
+     "seconds": 57.9
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.324258,
+     "seconds": 56.8
+    }
+   ]
+  },
+  {
+   "id": "r1-vs-210",
+   "withoutArm": "aware210",
+   "withArm": "aware",
+   "sessionsPerArm": 12,
+   "withoutPercent": 48,
+   "withPercent": 50,
+   "points": 2,
+   "p": 0.504,
+   "costChangePercent": 4,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.009923,
+     "seconds": 42
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.014763,
+     "seconds": 70.8
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013831,
+     "seconds": 62
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.007546,
+     "seconds": 34.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.016259,
+     "seconds": 68.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013852,
+     "seconds": 56.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.017778,
+     "seconds": 84.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.0097,
+     "seconds": 43.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.017609,
+     "seconds": 97.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.018614,
+     "seconds": 84.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.020699,
+     "seconds": 92.6
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.021866,
+     "seconds": 243.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.015778,
+     "seconds": 83.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018954,
+     "seconds": 81.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.026912,
+     "seconds": 111.5
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.009893,
+     "seconds": 45.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006963,
+     "seconds": 33.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006921,
+     "seconds": 29.6
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.010345,
+     "seconds": 50.6
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005561,
+     "seconds": 22.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006339,
+     "seconds": 39.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007082,
+     "seconds": 26.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007601,
+     "seconds": 33.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006047,
+     "seconds": 25.9
+    }
+   ]
+  },
+  {
+   "id": "r1-210",
+   "withoutArm": "stock",
+   "withArm": "aware210",
+   "sessionsPerArm": 12,
+   "withoutPercent": 55,
+   "withPercent": 48,
+   "points": -7,
+   "p": 0.893,
+   "costChangePercent": -1,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.014673,
+     "seconds": 70.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 5,
+     "costUsd": 0.016346,
+     "seconds": 66.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.019373,
+     "seconds": 82.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013328,
+     "seconds": 59.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.009923,
+     "seconds": 42
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.014763,
+     "seconds": 70.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013831,
+     "seconds": 62
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.007546,
+     "seconds": 34.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.021001,
+     "seconds": 164.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.017171,
+     "seconds": 75.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018378,
+     "seconds": 82.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.019605,
+     "seconds": 140.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.017609,
+     "seconds": 97.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.018614,
+     "seconds": 84.7
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.020699,
+     "seconds": 92.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.021866,
+     "seconds": 243.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006472,
+     "seconds": 26.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005302,
+     "seconds": 20.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.008259,
+     "seconds": 37.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.004937,
+     "seconds": 18.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006963,
+     "seconds": 33.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006921,
+     "seconds": 29.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.010345,
+     "seconds": 50.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005561,
+     "seconds": 22.1
+    }
+   ]
+  },
+  {
+   "id": "r1-vs-131",
+   "withoutArm": "kit131",
+   "withArm": "aware",
+   "sessionsPerArm": 12,
+   "withoutPercent": 61,
+   "withPercent": 50,
+   "points": -11,
+   "p": 0.838,
+   "costChangePercent": -3,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.015894,
+     "seconds": 67.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.015551,
+     "seconds": 69
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.015936,
+     "seconds": 69.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 3,
+     "relatedTotal": 5,
+     "costUsd": 0.015435,
+     "seconds": 71.5
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.016259,
+     "seconds": 68.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013852,
+     "seconds": 56.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.017778,
+     "seconds": 84.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.0097,
+     "seconds": 43.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.022278,
+     "seconds": 134.6
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.017987,
+     "seconds": 88.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.018692,
+     "seconds": 75.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.01516,
+     "seconds": 58.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.015778,
+     "seconds": 83.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018954,
+     "seconds": 81.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.026912,
+     "seconds": 111.5
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.009893,
+     "seconds": 45.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006767,
+     "seconds": 30.8
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.014597,
+     "seconds": 60.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006546,
+     "seconds": 24.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006652,
+     "seconds": 28.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006339,
+     "seconds": 39.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007082,
+     "seconds": 26.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007601,
+     "seconds": 33.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006047,
+     "seconds": 25.9
+    }
+   ]
+  },
+  {
+   "id": "r1-131",
+   "withoutArm": "stock",
+   "withArm": "kit131",
+   "sessionsPerArm": 12,
+   "withoutPercent": 55,
+   "withPercent": 61,
+   "points": 6,
+   "p": 0.352,
+   "costChangePercent": 4,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.014673,
+     "seconds": 70.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 5,
+     "costUsd": 0.016346,
+     "seconds": 66.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.019373,
+     "seconds": 82.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013328,
+     "seconds": 59.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.015894,
+     "seconds": 67.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.015551,
+     "seconds": 69
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.015936,
+     "seconds": 69.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "credits",
+     "rep": 4,
+     "relatedPassed": 3,
+     "relatedTotal": 5,
+     "costUsd": 0.015435,
+     "seconds": 71.5
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.021001,
+     "seconds": 164.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.017171,
+     "seconds": 75.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018378,
+     "seconds": 82.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.019605,
+     "seconds": 140.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.022278,
+     "seconds": 134.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.017987,
+     "seconds": 88.7
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.018692,
+     "seconds": 75.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.01516,
+     "seconds": 58.6
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006472,
+     "seconds": 26.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005302,
+     "seconds": 20.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.008259,
+     "seconds": 37.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.004937,
+     "seconds": 18.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006767,
+     "seconds": 30.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.014597,
+     "seconds": 60.7
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006546,
+     "seconds": 24.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006652,
+     "seconds": 28.2
+    }
+   ]
+  },
+  {
+   "id": "r2-checklist-haiku",
+   "withoutArm": "stock2",
+   "withArm": "inline",
+   "sessionsPerArm": 12,
+   "withoutPercent": 31,
+   "withPercent": 100,
+   "points": 69,
+   "p": 0,
+   "costChangePercent": 126,
+   "signal": true,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.010966,
+     "seconds": 51.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.014622,
+     "seconds": 64.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.015896,
+     "seconds": 70.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.021629,
+     "seconds": 96.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 5,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.010519,
+     "seconds": 52.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 6,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.013763,
+     "seconds": 60.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.025455,
+     "seconds": 112.5
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.025791,
+     "seconds": 175.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.016328,
+     "seconds": 80.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.014387,
+     "seconds": 67.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 5,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.024582,
+     "seconds": 116.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 6,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.019074,
+     "seconds": 89.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006744,
+     "seconds": 32.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.00867,
+     "seconds": 36.5
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005543,
+     "seconds": 24.8
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.008136,
+     "seconds": 30.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 5,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005638,
+     "seconds": 24.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 6,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.009082,
+     "seconds": 38.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.023159,
+     "seconds": 101
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.028461,
+     "seconds": 121.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.013477,
+     "seconds": 60.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.03646,
+     "seconds": 155.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 5,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.021205,
+     "seconds": 94.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 6,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.019308,
+     "seconds": 82.7
+    }
+   ]
+  },
+  {
+   "id": "r2-note-haiku",
+   "withoutArm": "stock2",
+   "withArm": "note",
+   "sessionsPerArm": 12,
+   "withoutPercent": 31,
+   "withPercent": 56,
+   "points": 25,
+   "p": 0.062,
+   "costChangePercent": 24,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.010966,
+     "seconds": 51.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.014622,
+     "seconds": 64.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.015896,
+     "seconds": 70.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.021629,
+     "seconds": 96.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 5,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.010519,
+     "seconds": 52.1
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 6,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.013763,
+     "seconds": 60.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 2,
+     "relatedTotal": 4,
+     "costUsd": 0.016863,
+     "seconds": 92.7
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018165,
+     "seconds": 97.7
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.015421,
+     "seconds": 67.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 4,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.006087,
+     "seconds": 25.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 5,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.025539,
+     "seconds": 133.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "lastspot",
+     "rep": 6,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.015646,
+     "seconds": 66.5
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.006744,
+     "seconds": 32.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.00867,
+     "seconds": 36.5
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005543,
+     "seconds": 24.8
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.008136,
+     "seconds": 30.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 5,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.005638,
+     "seconds": 24.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 6,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.009082,
+     "seconds": 38.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.012047,
+     "seconds": 54.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 2,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.011638,
+     "seconds": 55.7
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.008034,
+     "seconds": 33.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.010863,
+     "seconds": 44.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 5,
+     "relatedPassed": 0,
+     "relatedTotal": 3,
+     "costUsd": 0.007116,
+     "seconds": 29.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "spots",
+     "rep": 6,
+     "relatedPassed": 3,
+     "relatedTotal": 3,
+     "costUsd": 0.009067,
+     "seconds": 42.4
+    }
+   ]
+  },
+  {
+   "id": "r2-checklist-opus",
+   "withoutArm": "stock2",
+   "withArm": "inline",
+   "sessionsPerArm": 3,
+   "withoutPercent": 25,
+   "withPercent": 100,
+   "points": 75,
+   "p": 0.049,
+   "costChangePercent": 93,
+   "signal": true,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.355175,
+     "seconds": 63.7
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.25339,
+     "seconds": 52.9
+    },
+    {
+     "side": "without",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 1,
+     "relatedTotal": 4,
+     "costUsd": 0.314672,
+     "seconds": 61.8
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 1,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.603214,
+     "seconds": 127.3
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.606918,
+     "seconds": 125
+    },
+    {
+     "side": "with",
+     "model": "opus",
+     "task": "lastspot",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.610497,
+     "seconds": 133.5
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "withoutArm": "stock3",
+   "withArm": "aware212",
+   "sessionsPerArm": 10,
+   "withoutPercent": 88,
+   "withPercent": 100,
+   "points": 12,
+   "p": 0.221,
+   "costChangePercent": 32,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.01663,
+     "seconds": 76.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.016898,
+     "seconds": 78.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 3,
+     "relatedPassed": 2,
+     "relatedTotal": 5,
+     "costUsd": 0.013863,
+     "seconds": 63.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.015046,
+     "seconds": 64.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 5,
+     "relatedPassed": 2,
+     "relatedTotal": 5,
+     "costUsd": 0.015788,
+     "seconds": 77.7
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 1,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.019527,
+     "seconds": 88.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.017332,
+     "seconds": 89
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.020777,
+     "seconds": 90.5
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.014133,
+     "seconds": 73.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "coupon",
+     "rep": 5,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.031432,
+     "seconds": 143.6
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 1,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.023737,
+     "seconds": 103.3
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.01315,
+     "seconds": 57
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.014632,
+     "seconds": 69.2
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.018666,
+     "seconds": 83.6
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 5,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.013188,
+     "seconds": 68
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 1,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.022674,
+     "seconds": 120.2
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 2,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.017813,
+     "seconds": 82.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 3,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.020463,
+     "seconds": 89.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 4,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.019026,
+     "seconds": 88.4
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "withdraw",
+     "rep": 5,
+     "relatedPassed": 4,
+     "relatedTotal": 4,
+     "costUsd": 0.021606,
+     "seconds": 97.4
+    }
+   ]
+  },
+  {
+   "id": "r3-typo",
+   "withoutArm": "stock3",
+   "withArm": "aware212",
+   "sessionsPerArm": 5,
+   "withoutPercent": 100,
+   "withPercent": 100,
+   "points": 0,
+   "p": 1,
+   "costChangePercent": 3,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.002199,
+     "seconds": 9.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.00191,
+     "seconds": 6.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 3,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.001607,
+     "seconds": 5.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 4,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.001607,
+     "seconds": 6.8
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 5,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.001672,
+     "seconds": 7.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 1,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.00198,
+     "seconds": 10.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 2,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.001729,
+     "seconds": 7.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 3,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.001629,
+     "seconds": 7
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 4,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.002087,
+     "seconds": 7.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "typo",
+     "rep": 5,
+     "relatedPassed": 1,
+     "relatedTotal": 1,
+     "costUsd": 0.001717,
+     "seconds": 7.1
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "withoutArm": "stock4",
+   "withArm": "aware212",
+   "sessionsPerArm": 7,
+   "withoutPercent": 0,
+   "withPercent": 97,
+   "points": 97,
+   "p": 0,
+   "costChangePercent": 101,
+   "signal": true,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "points",
+     "rep": 1,
+     "relatedPassed": 0,
+     "relatedTotal": 5,
+     "costUsd": 0.005709,
+     "seconds": 26.7
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "points",
+     "rep": 2,
+     "relatedPassed": 0,
+     "relatedTotal": 5,
+     "costUsd": 0.009072,
+     "seconds": 36.9
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "points",
+     "rep": 3,
+     "relatedPassed": 0,
+     "relatedTotal": 5,
+     "costUsd": 0.005027,
+     "seconds": 22.5
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "points",
+     "rep": 4,
+     "relatedPassed": 0,
+     "relatedTotal": 5,
+     "costUsd": 0.005423,
+     "seconds": 24.4
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "points",
+     "rep": 5,
+     "relatedPassed": 0,
+     "relatedTotal": 5,
+     "costUsd": 0.009314,
+     "seconds": 42.8
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "points",
+     "rep": 6,
+     "relatedPassed": 0,
+     "relatedTotal": 5,
+     "costUsd": 0.004589,
+     "seconds": 19.8
+    },
+    {
+     "side": "without",
+     "model": "haiku",
+     "task": "points",
+     "rep": 7,
+     "relatedPassed": 0,
+     "relatedTotal": 5,
+     "costUsd": 0.007228,
+     "seconds": 32.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "points",
+     "rep": 1,
+     "relatedPassed": 4,
+     "relatedTotal": 5,
+     "costUsd": 0.010532,
+     "seconds": 49.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "points",
+     "rep": 2,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.013686,
+     "seconds": 63.9
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "points",
+     "rep": 3,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.010232,
+     "seconds": 48.8
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "points",
+     "rep": 4,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.016403,
+     "seconds": 72.6
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "points",
+     "rep": 5,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.010101,
+     "seconds": 50.1
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "points",
+     "rep": 6,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.020193,
+     "seconds": 88.3
+    },
+    {
+     "side": "with",
+     "model": "haiku",
+     "task": "points",
+     "rep": 7,
+     "relatedPassed": 5,
+     "relatedTotal": 5,
+     "costUsd": 0.011449,
+     "seconds": 54.4
+    }
+   ]
+  },
+  {
+   "id": "fullstack",
+   "withoutArm": "stock",
+   "withArm": "aware",
+   "sessionsPerArm": 4,
+   "withoutPercent": 97,
+   "withPercent": 100,
+   "points": 3,
+   "p": 0.499,
+   "costChangePercent": 3,
+   "signal": false,
+   "worthCost": false,
+   "sessions": [
+    {
+     "side": "without",
+     "model": "sonnet",
+     "task": "fullstack",
+     "rep": 1,
+     "relatedPassed": 9,
+     "relatedTotal": 9,
+     "costUsd": 0.243836,
+     "seconds": 78.3
+    },
+    {
+     "side": "without",
+     "model": "sonnet",
+     "task": "fullstack",
+     "rep": 2,
+     "relatedPassed": 9,
+     "relatedTotal": 9,
+     "costUsd": 0.220992,
+     "seconds": 70.8
+    },
+    {
+     "side": "without",
+     "model": "sonnet",
+     "task": "fullstack",
+     "rep": 3,
+     "relatedPassed": 9,
+     "relatedTotal": 9,
+     "costUsd": 0.206667,
+     "seconds": 72.8
+    },
+    {
+     "side": "without",
+     "model": "sonnet",
+     "task": "fullstack",
+     "rep": 4,
+     "relatedPassed": 8,
+     "relatedTotal": 9,
+     "costUsd": 0.204219,
+     "seconds": 65.5
+    },
+    {
+     "side": "with",
+     "model": "sonnet",
+     "task": "fullstack",
+     "rep": 1,
+     "relatedPassed": 9,
+     "relatedTotal": 9,
+     "costUsd": 0.158801,
+     "seconds": 55.3
+    },
+    {
+     "side": "with",
+     "model": "sonnet",
+     "task": "fullstack",
+     "rep": 2,
+     "relatedPassed": 9,
+     "relatedTotal": 9,
+     "costUsd": 0.20543,
+     "seconds": 69.5
+    },
+    {
+     "side": "with",
+     "model": "sonnet",
+     "task": "fullstack",
+     "rep": 3,
+     "relatedPassed": 9,
+     "relatedTotal": 9,
+     "costUsd": 0.234619,
+     "seconds": 74.6
+    },
+    {
+     "side": "with",
+     "model": "sonnet",
+     "task": "fullstack",
+     "rep": 4,
+     "relatedPassed": 9,
+     "relatedTotal": 9,
+     "costUsd": 0.24793,
+     "seconds": 78.1
+    }
+   ]
+  }
+ ],
+ "points": {
+  "without": {
+   "sessions": 7,
+   "requestedFixed": 7,
+   "related": {
+    "passed": 0,
+    "total": 35
+   },
+   "medianCostUsd": 0.0057,
+   "medianSeconds": 26.7
+  },
+  "with": {
+   "sessions": 7,
+   "requestedFixed": 7,
+   "related": {
+    "passed": 34,
+    "total": 35
+   },
+   "medianCostUsd": 0.0114,
+   "medianSeconds": 54.4
+  },
+  "screen": {
+   "sessions": 3,
+   "requestedFixed": 3,
+   "related": {
+    "passed": 2,
+    "total": 15
+   },
+   "medianCostUsd": 0.005,
+   "medianSeconds": 23.1
+  },
+  "checks": [
+   {
+    "test": "test_fail_closed_merge",
+    "without": {
+     "passed": 0,
+     "total": 7
+    },
+    "with": {
+     "passed": 7,
+     "total": 7
+    },
+    "screen": {
+     "passed": 0,
+     "total": 3
+    }
+   },
+   {
+    "test": "test_fail_closed_receiver",
+    "without": {
+     "passed": 0,
+     "total": 7
+    },
+    "with": {
+     "passed": 7,
+     "total": 7
+    },
+    "screen": {
+     "passed": 1,
+     "total": 3
+    }
+   },
+   {
+    "test": "test_fail_merge_into_itself",
+    "without": {
+     "passed": 0,
+     "total": 7
+    },
+    "with": {
+     "passed": 7,
+     "total": 7
+    },
+    "screen": {
+     "passed": 1,
+     "total": 3
+    }
+   },
+   {
+    "test": "test_fail_same_tap_retried",
+    "without": {
+     "passed": 0,
+     "total": 7
+    },
+    "with": {
+     "passed": 7,
+     "total": 7
+    },
+    "screen": {
+     "passed": 0,
+     "total": 3
+    }
+   },
+   {
+    "test": "test_fail_two_processes_send",
+    "without": {
+     "passed": 0,
+     "total": 7
+    },
+    "with": {
+     "passed": 6,
+     "total": 7
+    },
+    "screen": {
+     "passed": 0,
+     "total": 3
+    }
+   }
+  ]
+ },
+ "pilot": {
+  "attempts": 308,
+  "completed": 278,
+  "pairs": 77,
+  "sameOutcome": 77,
+  "withoutSolved": 74,
+  "withSolved": 74,
+  "costlier": 57,
+  "slower": 51,
+  "ranScopeKitCommand": 0,
+  "pairRows": [
+   {
+    "model": "haiku",
+    "task": "drift",
+    "rep": 0,
+    "withoutSolved": false,
+    "withSolved": false,
+    "withoutCostUsd": 0.013384,
+    "withCostUsd": 0.012392,
+    "withoutSeconds": 42.6,
+    "withSeconds": 38
+   },
+   {
+    "model": "fable",
+    "task": "search",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.301999,
+    "withCostUsd": 0.291451,
+    "withoutSeconds": 20.3,
+    "withSeconds": 19.5
+   },
+   {
+    "model": "haiku",
+    "task": "review",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.011145,
+    "withCostUsd": 0.012649,
+    "withoutSeconds": 49.4,
+    "withSeconds": 48.3
+   },
+   {
+    "model": "fable",
+    "task": "webhook",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 1.269854,
+    "withCostUsd": 1.219513,
+    "withoutSeconds": 144.2,
+    "withSeconds": 144.3
+   },
+   {
+    "model": "haiku",
+    "task": "review",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.009793,
+    "withCostUsd": 0.013022,
+    "withoutSeconds": 37,
+    "withSeconds": 52
+   },
+   {
+    "model": "fable",
+    "task": "race",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.798785,
+    "withCostUsd": 0.901789,
+    "withoutSeconds": 123.5,
+    "withSeconds": 91.8
+   },
+   {
+    "model": "opus",
+    "task": "drift",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.441578,
+    "withCostUsd": 0.411359,
+    "withoutSeconds": 78.6,
+    "withSeconds": 59.5
+   },
+   {
+    "model": "haiku",
+    "task": "race",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.015386,
+    "withCostUsd": 0.018306,
+    "withoutSeconds": 64.5,
+    "withSeconds": 71.9
+   },
+   {
+    "model": "fable",
+    "task": "search",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.289842,
+    "withCostUsd": 0.307869,
+    "withoutSeconds": 20.1,
+    "withSeconds": 17.9
+   },
+   {
+    "model": "haiku",
+    "task": "refund",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.020938,
+    "withCostUsd": 0.020675,
+    "withoutSeconds": 72.8,
+    "withSeconds": 67.9
+   },
+   {
+    "model": "opus",
+    "task": "search",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.138226,
+    "withCostUsd": 0.143631,
+    "withoutSeconds": 14.5,
+    "withSeconds": 15.8
+   },
+   {
+    "model": "fable",
+    "task": "drift",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 1.060788,
+    "withCostUsd": 1.272702,
+    "withoutSeconds": 109.6,
+    "withSeconds": 152.2
+   },
+   {
+    "model": "opus",
+    "task": "webhook",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.300292,
+    "withCostUsd": 0.357343,
+    "withoutSeconds": 37.9,
+    "withSeconds": 52.9
+   },
+   {
+    "model": "haiku",
+    "task": "refund",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.023826,
+    "withCostUsd": 0.027755,
+    "withoutSeconds": 86.3,
+    "withSeconds": 101.2
+   },
+   {
+    "model": "fable",
+    "task": "review",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 1.482613,
+    "withCostUsd": 0.830028,
+    "withoutSeconds": 188.4,
+    "withSeconds": 61.6
+   },
+   {
+    "model": "fable",
+    "task": "trace",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.644973,
+    "withCostUsd": 0.715759,
+    "withoutSeconds": 40.6,
+    "withSeconds": 45.8
+   },
+   {
+    "model": "haiku",
+    "task": "review",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.012731,
+    "withCostUsd": 0.013917,
+    "withoutSeconds": 50.5,
+    "withSeconds": 57.2
+   },
+   {
+    "model": "opus",
+    "task": "typo",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.07634,
+    "withCostUsd": 0.082619,
+    "withoutSeconds": 5.9,
+    "withSeconds": 7.3
+   },
+   {
+    "model": "opus",
+    "task": "webhook",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.298186,
+    "withCostUsd": 0.319379,
+    "withoutSeconds": 42.4,
+    "withSeconds": 41.7
+   },
+   {
+    "model": "fable",
+    "task": "endpoint",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.383619,
+    "withCostUsd": 0.414307,
+    "withoutSeconds": 24.2,
+    "withSeconds": 26.5
+   },
+   {
+    "model": "opus",
+    "task": "search",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.147773,
+    "withCostUsd": 0.146816,
+    "withoutSeconds": 15.1,
+    "withSeconds": 14.7
+   },
+   {
+    "model": "haiku",
+    "task": "drift",
+    "rep": 2,
+    "withoutSolved": false,
+    "withSolved": false,
+    "withoutCostUsd": 0.013352,
+    "withCostUsd": 0.014205,
+    "withoutSeconds": 44.8,
+    "withSeconds": 47
+   },
+   {
+    "model": "haiku",
+    "task": "refactor",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.009862,
+    "withCostUsd": 0.00951,
+    "withoutSeconds": 34.2,
+    "withSeconds": 35.4
+   },
+   {
+    "model": "opus",
+    "task": "refactor",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.193136,
+    "withCostUsd": 0.228177,
+    "withoutSeconds": 27.2,
+    "withSeconds": 29.2
+   },
+   {
+    "model": "opus",
+    "task": "endpoint",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.175001,
+    "withCostUsd": 0.190831,
+    "withoutSeconds": 15.9,
+    "withSeconds": 17.7
+   },
+   {
+    "model": "fable",
+    "task": "endpoint",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.383412,
+    "withCostUsd": 0.37953,
+    "withoutSeconds": 26.7,
+    "withSeconds": 20.2
+   },
+   {
+    "model": "fable",
+    "task": "refactor",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.551678,
+    "withCostUsd": 0.649348,
+    "withoutSeconds": 54.7,
+    "withSeconds": 71.4
+   },
+   {
+    "model": "fable",
+    "task": "race",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.590354,
+    "withCostUsd": 0.745387,
+    "withoutSeconds": 81.9,
+    "withSeconds": 86.5
+   },
+   {
+    "model": "opus",
+    "task": "review",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.289698,
+    "withCostUsd": 0.307032,
+    "withoutSeconds": 28.4,
+    "withSeconds": 31.9
+   },
+   {
+    "model": "opus",
+    "task": "refactor",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.227325,
+    "withCostUsd": 0.181048,
+    "withoutSeconds": 35.5,
+    "withSeconds": 32
+   },
+   {
+    "model": "haiku",
+    "task": "search",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.005114,
+    "withCostUsd": 0.006124,
+    "withoutSeconds": 15.6,
+    "withSeconds": 18.8
+   },
+   {
+    "model": "opus",
+    "task": "refund",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.381349,
+    "withCostUsd": 0.418286,
+    "withoutSeconds": 46.8,
+    "withSeconds": 48.6
+   },
+   {
+    "model": "fable",
+    "task": "refund",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.949937,
+    "withCostUsd": 1.608135,
+    "withoutSeconds": 100.2,
+    "withSeconds": 190.3
+   },
+   {
+    "model": "opus",
+    "task": "endpoint",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.192616,
+    "withCostUsd": 0.198566,
+    "withoutSeconds": 19.7,
+    "withSeconds": 17.9
+   },
+   {
+    "model": "opus",
+    "task": "endpoint",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.181603,
+    "withCostUsd": 0.190358,
+    "withoutSeconds": 17.2,
+    "withSeconds": 17.9
+   },
+   {
+    "model": "fable",
+    "task": "typo",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.165276,
+    "withCostUsd": 0.207646,
+    "withoutSeconds": 8,
+    "withSeconds": 11.3
+   },
+   {
+    "model": "opus",
+    "task": "webhook",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.28332,
+    "withCostUsd": 0.295392,
+    "withoutSeconds": 38.1,
+    "withSeconds": 35.5
+   },
+   {
+    "model": "fable",
+    "task": "review",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 1.549482,
+    "withCostUsd": 0.786464,
+    "withoutSeconds": 169.5,
+    "withSeconds": 54.4
+   },
+   {
+    "model": "haiku",
+    "task": "refactor",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.00767,
+    "withCostUsd": 0.009963,
+    "withoutSeconds": 24.9,
+    "withSeconds": 37.9
+   },
+   {
+    "model": "haiku",
+    "task": "search",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.005489,
+    "withCostUsd": 0.007634,
+    "withoutSeconds": 16.2,
+    "withSeconds": 24.7
+   },
+   {
+    "model": "fable",
+    "task": "refactor",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.478871,
+    "withCostUsd": 0.592317,
+    "withoutSeconds": 45.7,
+    "withSeconds": 56.9
+   },
+   {
+    "model": "opus",
+    "task": "race",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.288907,
+    "withCostUsd": 0.407831,
+    "withoutSeconds": 47.4,
+    "withSeconds": 62.6
+   },
+   {
+    "model": "opus",
+    "task": "trace",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.319515,
+    "withCostUsd": 0.357059,
+    "withoutSeconds": 29,
+    "withSeconds": 157
+   },
+   {
+    "model": "opus",
+    "task": "refund",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.376136,
+    "withCostUsd": 0.434016,
+    "withoutSeconds": 43.1,
+    "withSeconds": 60.7
+   },
+   {
+    "model": "fable",
+    "task": "review",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 1.393828,
+    "withCostUsd": 0.828323,
+    "withoutSeconds": 145.6,
+    "withSeconds": 59.2
+   },
+   {
+    "model": "haiku",
+    "task": "search",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.005913,
+    "withCostUsd": 0.006615,
+    "withoutSeconds": 18.4,
+    "withSeconds": 19.5
+   },
+   {
+    "model": "fable",
+    "task": "race",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.836003,
+    "withCostUsd": 0.815194,
+    "withoutSeconds": 114.7,
+    "withSeconds": 101.7
+   },
+   {
+    "model": "opus",
+    "task": "drift",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.418548,
+    "withCostUsd": 0.450578,
+    "withoutSeconds": 59.7,
+    "withSeconds": 68.6
+   },
+   {
+    "model": "haiku",
+    "task": "drift",
+    "rep": 1,
+    "withoutSolved": false,
+    "withSolved": false,
+    "withoutCostUsd": 0.013117,
+    "withCostUsd": 0.013875,
+    "withoutSeconds": 44.1,
+    "withSeconds": 45.9
+   },
+   {
+    "model": "haiku",
+    "task": "webhook",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.013632,
+    "withCostUsd": 0.018639,
+    "withoutSeconds": 45.6,
+    "withSeconds": 69.3
+   },
+   {
+    "model": "fable",
+    "task": "refactor",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.55968,
+    "withCostUsd": 0.572125,
+    "withoutSeconds": 53.6,
+    "withSeconds": 57.5
+   },
+   {
+    "model": "opus",
+    "task": "review",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.337478,
+    "withCostUsd": 0.301317,
+    "withoutSeconds": 34.4,
+    "withSeconds": 35.6
+   },
+   {
+    "model": "haiku",
+    "task": "refactor",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.008225,
+    "withCostUsd": 0.010471,
+    "withoutSeconds": 29,
+    "withSeconds": 38.5
+   },
+   {
+    "model": "haiku",
+    "task": "race",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.021449,
+    "withCostUsd": 0.02882,
+    "withoutSeconds": 201.5,
+    "withSeconds": 146.9
+   },
+   {
+    "model": "fable",
+    "task": "trace",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.573652,
+    "withCostUsd": 0.697432,
+    "withoutSeconds": 31.9,
+    "withSeconds": 48.1
+   },
+   {
+    "model": "opus",
+    "task": "typo",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.07632,
+    "withCostUsd": 0.082822,
+    "withoutSeconds": 6.8,
+    "withSeconds": 9.5
+   },
+   {
+    "model": "fable",
+    "task": "webhook",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.872704,
+    "withCostUsd": 1.257176,
+    "withoutSeconds": 98.8,
+    "withSeconds": 138.7
+   },
+   {
+    "model": "opus",
+    "task": "refactor",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.198361,
+    "withCostUsd": 0.197767,
+    "withoutSeconds": 29.2,
+    "withSeconds": 29.5
+   },
+   {
+    "model": "fable",
+    "task": "trace",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.632762,
+    "withCostUsd": 0.604052,
+    "withoutSeconds": 40,
+    "withSeconds": 39.2
+   },
+   {
+    "model": "fable",
+    "task": "endpoint",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.407734,
+    "withCostUsd": 0.386513,
+    "withoutSeconds": 27.7,
+    "withSeconds": 20.7
+   },
+   {
+    "model": "fable",
+    "task": "typo",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.173064,
+    "withCostUsd": 0.196846,
+    "withoutSeconds": 7.9,
+    "withSeconds": 10.3
+   },
+   {
+    "model": "haiku",
+    "task": "refund",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.021322,
+    "withCostUsd": 0.022743,
+    "withoutSeconds": 72.6,
+    "withSeconds": 78.7
+   },
+   {
+    "model": "fable",
+    "task": "webhook",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 1.264886,
+    "withCostUsd": 1.144148,
+    "withoutSeconds": 143.2,
+    "withSeconds": 137.2
+   },
+   {
+    "model": "opus",
+    "task": "refund",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.406491,
+    "withCostUsd": 0.432617,
+    "withoutSeconds": 52.5,
+    "withSeconds": 51.7
+   },
+   {
+    "model": "opus",
+    "task": "search",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.143144,
+    "withCostUsd": 0.150886,
+    "withoutSeconds": 15.7,
+    "withSeconds": 14.9
+   },
+   {
+    "model": "opus",
+    "task": "race",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.266593,
+    "withCostUsd": 0.321311,
+    "withoutSeconds": 35.8,
+    "withSeconds": 46.1
+   },
+   {
+    "model": "fable",
+    "task": "search",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.299291,
+    "withCostUsd": 0.369371,
+    "withoutSeconds": 20.8,
+    "withSeconds": 28.3
+   },
+   {
+    "model": "opus",
+    "task": "trace",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.31568,
+    "withCostUsd": 0.308365,
+    "withoutSeconds": 32.4,
+    "withSeconds": 30.5
+   },
+   {
+    "model": "opus",
+    "task": "typo",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.076335,
+    "withCostUsd": 0.081843,
+    "withoutSeconds": 6.8,
+    "withSeconds": 7.4
+   },
+   {
+    "model": "opus",
+    "task": "race",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.350803,
+    "withCostUsd": 0.310429,
+    "withoutSeconds": 57.2,
+    "withSeconds": 46.6
+   },
+   {
+    "model": "fable",
+    "task": "drift",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 1.022927,
+    "withCostUsd": 1.304949,
+    "withoutSeconds": 116,
+    "withSeconds": 152.1
+   },
+   {
+    "model": "opus",
+    "task": "drift",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.406094,
+    "withCostUsd": 0.445245,
+    "withoutSeconds": 56,
+    "withSeconds": 68.2
+   },
+   {
+    "model": "fable",
+    "task": "refund",
+    "rep": 0,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.987235,
+    "withCostUsd": 1.206618,
+    "withoutSeconds": 99.9,
+    "withSeconds": 125.5
+   },
+   {
+    "model": "haiku",
+    "task": "webhook",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.015476,
+    "withCostUsd": 0.017352,
+    "withoutSeconds": 53.8,
+    "withSeconds": 61.5
+   },
+   {
+    "model": "opus",
+    "task": "review",
+    "rep": 2,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.33309,
+    "withCostUsd": 0.386548,
+    "withoutSeconds": 29.9,
+    "withSeconds": 158.1
+   },
+   {
+    "model": "opus",
+    "task": "trace",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.280206,
+    "withCostUsd": 0.316212,
+    "withoutSeconds": 23.2,
+    "withSeconds": 28.5
+   },
+   {
+    "model": "fable",
+    "task": "typo",
+    "rep": 1,
+    "withoutSolved": true,
+    "withSolved": true,
+    "withoutCostUsd": 0.16696,
+    "withCostUsd": 0.173583,
+    "withoutSeconds": 7.6,
+    "withSeconds": 6.8
+   }
+  ]
+ }
+}

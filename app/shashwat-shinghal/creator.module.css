@@ -1,0 +1,69 @@
+.header {
+  padding-top: calc(var(--nav-h) + 2rem);
+}
+
+.portrait {
+  width: 80vw;
+  margin-top: 2rem;
+  margin-inline: auto;
+  margin-bottom: calc(var(--space-section) * -1 - var(--overhang));
+}
+
+.lens img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 64rem) {
+  .header {
+    height: calc(100svh - 5rem);
+    min-height: 38rem;
+    max-height: 58rem;
+    padding-bottom: 4rem;
+  }
+
+  .layout {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .portrait {
+    position: absolute;
+    right: var(--gutter);
+    bottom: calc(-4rem - var(--overhang));
+    width: min(44vw, 36rem, 100svh - 9rem);
+    margin: 0;
+  }
+}
+
+.row {
+  display: block;
+  padding: 0.45em 0;
+  border-top: var(--stroke) solid var(--line);
+}
+
+.rows li:last-child .row {
+  border-bottom: var(--stroke) solid var(--line);
+}
+
+.row:active {
+  background-color: var(--fg);
+  color: var(--bg);
+}
+
+@media (hover: hover) {
+  .row:hover {
+    background-color: var(--fg);
+    color: var(--bg);
+  }
+}
+
+/* The portrait hangs over the first lines on a narrow screen. On a wide one the steps make room. */
+@media (max-width: 63.99rem) {
+  .facts {
+    padding-top: calc(var(--space-section) + var(--overhang));
+  }
+}
