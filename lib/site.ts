@@ -18,7 +18,7 @@ export const SITE = {
   githubProfile: "https://github.com/shashwat2048",
   agensi: "https://agensi.io/skills/scopekit",
   youtube: "https://www.youtube.com/@shashwatshinghal2048",
-  release: "https://github.com/shashwat2048/scopekit/releases/tag/v2.1.3",
+  release: "https://github.com/shashwat2048/scopekit/releases/tag/v2.1.4",
   author: "Shashwat Shinghal",
-  version: "2.1.3",
+  version: "2.1.4",
 } as const;

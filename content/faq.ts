@@ -8,7 +8,7 @@ export const FAQ: FaqItem[] = [
     // README.md, core/awareness.md
     question: "What is ScopeKit?",
     answer:
-      "ScopeKit is a free, open-source toolkit for AI coding agents. Its main part is a short rule with four checks, which your agent runs when a change touches money, stock, balances or other shared state. It also has local commands for exploring a repository and 27 optional workflows.",
+      "ScopeKit is a free, open-source toolkit for AI coding agents. Its main part is a short rule with four checks, which your agent runs when a change affects money, stock, balances, limited capacity, or the status of an order, booking or payment. It also has local commands for exploring a repository and 27 optional workflows.",
   },
   {
     // ScopeKit-Story.md in this project, NOTICE.md
@@ -29,10 +29,10 @@ export const FAQ: FaqItem[] = [
       "Yes, it has setup for all three, plus Copilot CLI and Gemini CLI. Windsurf support is experimental. In Cursor, Aware mode needs you to paste one rule into User Rules. So far I've measured results in Claude Code.",
   },
   {
-    // benchmarks/aware_ab/README.md
+    // benchmarks/aware_ab/README.md, VERIFICATION.md (2.1.4)
     question: "Does ScopeKit really catch more bugs?",
     answer:
-      "On my hard tasks, yes. On a points-transfer task, Claude Code with Haiku 5.5 caught 0 of 35 related bugs without the rule and 34 of 35 with it. I tested on small apps I wrote myself, and every result is on the benchmarks page.",
+      "Yes, on the risky changes it's built for. On a points-transfer task, Claude Code with Haiku 5.5 caught 0 of 35 related bugs without the rule and 34 of 35 with it. In a smaller check of version 2.1.4, on three tasks I'd already used, it caught 36 of 36, against 9 of 36 without the rule. The test apps are small ones I wrote. The benchmarks page covers the 2.1.2 tests, and the 2.1.4 check is in the verification report on GitHub.",
   },
   {
     // SECURITY.md

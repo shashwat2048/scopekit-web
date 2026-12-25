@@ -12,6 +12,8 @@ const ID = {
   person: `${absoluteUrl("/shashwat-shinghal")}#person`,
 };
 const ref = (id: string) => ({ "@id": id });
+/** Google rejects a date without a time and timezone here. A plain date becomes midnight in India. */
+const dateTime = (date: string) => (date.includes("T") ? date : `${date}T00:00:00+05:30`);
 
 const person: JsonLdNode = {
   "@type": "Person",
@@ -45,7 +47,7 @@ const software: JsonLdNode = {
   name: SITE.name,
   alternateName: "ScopeKit by Shashwat Shinghal",
   description:
-    "A local command-line tool for AI coding agents, with 27 optional workflows and a short rule of four checks for changes to shared state.",
+    "A local command-line tool for AI coding agents, with 27 optional workflows and a short rule of four checks for changes to money, stock, balances and bookings.",
   // Other tools use this name on npm and PyPI.
   disambiguatingDescription:
     "The Python toolkit at github.com/shashwat2048/scopekit. It is not the scopekit package on npm or PyPI.",
@@ -72,7 +74,7 @@ function webPage(path: PagePath, extra: Record<string, unknown> = {}): JsonLdNod
     name: PAGES[path].title,
     description: PAGES[path].description,
     inLanguage: "en",
-    dateModified: PAGES[path].updated,
+    dateModified: dateTime(PAGES[path].updated),
     isPartOf: ref(ID.website),
     ...(path !== "/" && { breadcrumb: ref(`${url}#breadcrumb`) }),
     ...extra,
@@ -113,7 +115,7 @@ function article(): JsonLdNode {
     description: PAGES["/story"].description,
     image: `${url}/opengraph-image`,
     // No datePublished until the site has a real launch date.
-    dateModified: PAGES["/story"].updated,
+    dateModified: dateTime(PAGES["/story"].updated),
     inLanguage: "en",
     author: ref(ID.person),
     publisher: ref(ID.person),
@@ -133,7 +135,7 @@ function videos(shorts: readonly Short[]): JsonLdNode[] {
             name: title,
             description: hook,
             thumbnailUrl: [shortPoster(id), shortPoster(id, "hqdefault")],
-            uploadDate: date,
+            uploadDate: dateTime(date),
             embedUrl: shortEmbed(id),
             url: shortPage(id),
             inLanguage: "en",

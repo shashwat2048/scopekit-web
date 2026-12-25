@@ -967,7 +967,7 @@ export const MAKER = {
     },
     {
       title: "Why it's open source",
-      body: "The code, the methods and every result are public. Inspect it, experiment with it, challenge it.",
+      body: "The code, the methods and the benchmark data are public. Inspect it, experiment with it, challenge it.",
     },
   ],
   quote:

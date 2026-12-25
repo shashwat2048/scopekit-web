@@ -6,7 +6,7 @@ export type Action = { label: string; href: string };
 const GITHUB = "https://github.com/shashwat2048/scopekit";
 const AGENSI = "https://agensi.io/skills/scopekit";
 const YOUTUBE = "https://www.youtube.com/@shashwatshinghal2048";
-const RELEASE = `${GITHUB}/releases/tag/v2.1.3`;
+const RELEASE = `${GITHUB}/releases/tag/v2.1.4`;
 
 /** Section ids on the homepage. Links across the site use these. */
 export const SECTION_IDS = {
@@ -47,7 +47,7 @@ export const WHAT_IT_IS = {
   title: "What is ScopeKit?",
   paragraphs: [
     "Coding agents are good at fixing the bug you describe. They can miss the same bug in another part of your code.",
-    "ScopeKit is a short rule your agent reads. When a change touches money, stock, bookings or anything else two people can change at once, the rule tells it to run four checks before it says done. Other changes skip them.",
+    "ScopeKit is a short rule your agent reads. When a change affects money, stock, balances, limited spots, or the status of an order, booking or payment, the rule tells it to run four checks before it says done. Other changes skip them.",
     "It also comes with local commands for finding your way around a repository, and 27 optional workflows.",
   ],
 };
@@ -108,21 +108,21 @@ export const CHECKS: {
   source: Action;
 } = {
   title: "Four questions before “done”",
-  intro: "This is the whole trick. Your agent asks itself these when a change touches money, stock or anything else people share.",
+  intro: "This is the whole trick. Your agent asks itself these when a change affects money, stock, balances or bookings.",
   items: [
     {
       number: 1,
       title: "Who else writes this?",
       body: "Find every function that changes the same data, and fix the same fault there too.",
       example: "You fixed transfer(). merge() changes the same points and has the same bug.",
-      rule: "Find every function that writes the same data. Fix the same fault there too.",
+      rule: "Find every function that writes the same data. Fix the same fault there. Leave unrelated features alone.",
     },
     {
       number: 2,
       title: "What if two run at once?",
       body: "Assume two requests arrive at the same moment. Check the balance inside the update itself, or lock it before reading.",
       example: "Two sends both read 50 points and both take off 20. The balance says 30. It should say 10.",
-      rule: "Assume two processes run the code at once. Use a conditional update and check the affected row count, a unique constraint, or a lock before the read (SELECT ... FOR UPDATE, SQLite BEGIN IMMEDIATE). Plain transactions are not enough.",
+      rule: "Assume two processes run this at once. Use a conditional update and check the affected row count, a unique constraint, or a lock before the read (SELECT ... FOR UPDATE, SQLite BEGIN IMMEDIATE). Plain transactions are not enough.",
     },
     {
       number: 3,
@@ -136,11 +136,11 @@ export const CHECKS: {
       title: "What if it stops halfway?",
       body: "Make each multi-step operation fail in the middle, and confirm nothing is left behind.",
       example: "The sender is charged, then the receiver's account turns out to be closed. Both steps must undo.",
-      rule: "Make each multi-step operation fail halfway and confirm that nothing is left behind.",
+      rule: "Make each multi-step operation fail halfway and confirm nothing is left behind.",
     },
   ],
   after:
-    "Then it reproduces each one that applies with a short test, and says which ones it did not cover.",
+    "Then it reproduces the ones that could happen in your code, with one short test each, and says which it did not cover.",
   ruleLabel: "Just want the four checks?",
   ruleIntro: "Paste them into the file your agent reads, such as CLAUDE.md or AGENTS.md. No install, no Python.",
   copyLabel: "Copy the four checks",
@@ -150,11 +150,11 @@ export const CHECKS: {
 /** The checklist as plain text, for people who would rather paste it than install anything. */
 export const CHECKLIST = `## Before you finish a fix
 
-When a change touches money, stock, balances, limited capacity or other shared state, do these before you finish, even if the request does not mention them. Skip them for other changes.
+When a change affects money, stock, balances, limited capacity, or the status of an order, booking or payment, do these before you finish, even if not asked. Skip them for other changes, including ordinary database, cache and library bugs.
 
 ${CHECKS.items.map((check) => `${check.number}. ${check.rule}`).join("\n")}
 
-Reproduce each one that applies with a short test. Say which ones you did not cover.
+Reproduce only those that could happen here, with one short test each. Say which you did not cover.
 `;
 
 export const PROOF = {
@@ -397,7 +397,7 @@ export const FOOTER = {
       links: [
         { label: "GitHub", href: GITHUB },
         { label: "Agensi", href: AGENSI },
-        { label: "Release 2.1.3", href: RELEASE },
+        { label: "Release 2.1.4", href: RELEASE },
       ],
     },
     {

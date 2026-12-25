@@ -187,7 +187,7 @@ function join(copy: RoundCopy): Round {
 /** The seven comparisons in the published table, newest first. */
 const ROUNDS: Round[] = MAIN.map(join);
 
-/** The 2.1.2 rule, and the same four checks on their own. 2.1.3 only rewords the second check. */
+/** The 2.1.2 rule, and the same four checks on their own. 2.1.3 rewords the second check and 2.1.4 narrows when the checks apply. */
 const CURRENT = ["r4", "r3", "r2-checklist-haiku", "r2-checklist-opus"];
 export const CHECKLIST_ROUNDS = ROUNDS.filter((round) => CURRENT.includes(round.id));
 /** Older versions of ScopeKit, and wording we did not keep. */
@@ -247,7 +247,7 @@ export const BENCHMARK_PAGE = {
   },
   earlier: {
     title: "Earlier versions",
-    body: "Versions 1.3.0 and 2.1.1 showed no benefit. What I learned from them became the 2.1.2 checklist. Version 2.1.3 makes its second check safer for databases such as PostgreSQL.",
+    body: "Versions 1.3.0 and 2.1.1 showed no benefit. What I learned from them became the 2.1.2 checklist. Version 2.1.3 makes its second check safer for databases such as PostgreSQL, and 2.1.4 runs the checks only on changes to things like money, stock and bookings.",
     action: { label: "Read how it got here", href: "/story" },
   },
   otherTitle: "Smaller comparisons",
@@ -267,7 +267,7 @@ export const LIMITS = {
   title: "How I tested, and the limits",
   items: [
     "I wrote the rule, the test apps and the hidden tests myself.",
-    "The apps are three small Python projects. Large codebases are unmeasured.",
+    "The apps are three small Python projects. I haven't shown a benefit in large codebases or on ordinary bugs.",
     "Only Claude Code was tested. Cursor, Codex and the rest are unmeasured.",
     "Most of the evidence for the checklist comes from one model, Haiku 5.5.",
     "Rounds 2 to 4 were designed after earlier results were known.",
